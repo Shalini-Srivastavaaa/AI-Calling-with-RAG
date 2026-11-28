@@ -84,13 +84,10 @@ docker compose up --build
 ## Known limitations
 
 - Single user, no authentication or rate limiting. Do not expose the service to the internet as it is.
-- Only the caller's side of a call is recorded.
-- The default embedding model is English only.
-- Inbound calls, several simultaneous calls and non-Apple-Silicon Docker hosts are untested.
 - With many similar documents, retrieval can miss the right passage; the agent then declines or asks for clarification.
 - Search compares each query with every chunk, so it slows as the corpus grows.
 - The silence hang-up relies partly on speech events from the voice model, which can arrive late.
-- The agent answers questions only; it performs no actions such as bookings.
+- The agent answers questions only; it performs no actions such as bookings as of now.
 - Call recording and processing may require the other party's consent. Check the rules that apply before calling anyone.
 
 ## Documentation
