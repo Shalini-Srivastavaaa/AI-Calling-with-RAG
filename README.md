@@ -40,8 +40,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 | Measure | Result | Caveats |
 |---|---|---|
-| Voice response on a real phone call, with live retrieval | about 2–3 s heard (2.07–2.91 s, median 2.69 s) | One six-question call, one phone and network; timed by hand from a recording; before the latest retrieval changes |
-| Same call, logged by the agent | 1.39–2.28 s, median 1.84 s | Excludes the phone network |
+| Response latency on a phone call, with live retrieval | ~2 s at the agent, about 2.5 s as heard on call | Averages from one six-question call on one phone and network; agent 1.39–2.28 s, heard 2.07–2.91 s (timed by hand from a recording); before the latest retrieval changes |
 | Document search, 14,956 chunks (5 MB) | median about 40 ms (p95 67 ms) | Search only, inside Docker on an Apple M5 |
 | Retrieval Hit@3 after chunk-size tuning | 70% → 89% (1,200 → 400 characters) | 27 questions; measured with the earlier chunker, before section headings were added |
 | Key-fact accuracy of the voice model, FAQ only | 34 of 34 | Typed questions, single run; includes questions used for tuning |

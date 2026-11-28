@@ -49,6 +49,10 @@
       "heard_s": 2.59
     }
   ],
+  "average": {
+    "agent_s": 1.83,
+    "heard_s": 2.56
+  },
   "median": {
     "agent_s": 1.84,
     "heard_s": 2.69
