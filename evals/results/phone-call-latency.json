@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-27",
+  "model": "gemini-3.8-live",
+  "calls": 1,
+  "agent_s": "logged by the agent: from the caller going quiet to the agent starting to speak (excludes the phone network)",
+  "heard_s": "as heard on the phone: the same gap, timed by hand from a recording of the call; the recording is not part of this file",
+  "notes": "One call, one phone and network. Questions are described by topic; no transcript is included. Measured before section-aware chunking and the five-passage result limit. A closing remark (not a question) is left out.",
+  "questions": [
+    {
+      "question": "Specialist consultation fee",
+      "searched": true,
+      "search_ms": 63.1,
+      "agent_s": 2.07,
+      "heard_s": 2.89
+    },
+    {
+      "question": "Cancelling one hour before",
+      "searched": false,
+      "search_ms": null,
+      "agent_s": 1.39,
+      "heard_s": 2.07
+    },
+    {
+      "question": "Blood test time and fasting",
+      "searched": true,
+      "search_ms": 23.0,
+      "agent_s": 2.28,
+      "heard_s": 2.91
+    },
+    {
+      "question": "Special test report",
+      "searched": false,
+      "search_ms": null,
+      "agent_s": 1.53,
+      "heard_s": 2.08
+    },
+    {
+      "question": "Follow-up visit",
+      "searched": false,
+      "search_ms": null,
+      "agent_s": 1.92,
+      "heard_s": 2.79
+    },
+    {
+      "question": "Pharmacy (not in the document)",
+      "searched": true,
+      "search_ms": 13.3,
+      "agent_s": 1.77,
+      "heard_s": 2.59
+    }
+  ],
+  "median": {
+    "agent_s": 1.84,
+    "heard_s": 2.69
+  },
+  "range": {
+    "agent_s": [
+      1.39,
+      2.28
+    ],
+    "heard_s": [
+      2.07,
+      2.91
+    ]
+  }
+}

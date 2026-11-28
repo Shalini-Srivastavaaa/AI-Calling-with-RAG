@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "date": "2026-11-27T18:02:32",
+    "embedder": "local BAAI/bge-small-en-v1.5",
+    "smoke": false,
+    "corpus_mb": 1.0,
+    "chunk_sizes": [
+      400
+    ],
+    "languages": [
+      "en"
+    ],
+    "n_questions": 15,
+    "n_answerable": 12,
+    "k_answers": 5,
+    "python": "3.11.18",
+    "n_chunks": {
+      "400": 3001
+    },
+    "embedding_cache": {
+      "hits": 3025,
+      "new_embeddings": 0
+    },
+    "seconds": 1.9
+  },
+  "retrieval": {
+    "vector@400": {
+      "retriever": "vector",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 12,
+        "hit@1": 0.5,
+        "hit@3": 0.5,
+        "hit@5": 0.5833333333333334,
+        "mrr": 0.5166666666666667
+      },
+      "by_group": {
+        "faq": {
+          "n": 12,
+          "hit@1": 0.5,
+          "hit@3": 0.5,
+          "hit@5": 0.5833333333333334,
+          "mrr": 0.5166666666666667
+        }
+      },
+      "failures": [
+        {
+          "id": "h-01",
+          "question": "What's the fee to see a dermatologist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 4 hours before the slot are free of charge.\n\nThe Dermatology department in the Annexe is open weekdays from 10:00 AM to 4:00 PM. A eye examination cost"
+        },
+        {
+          "id": "h-02",
+          "question": "If I come back five days after my first visit, do I have to pay again?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 9 hours before the slot are free of charge.\n\nThe Neurology department in the Annexe is open alternate days from 10:00 AM to 6:00 PM. A follow-up visit "
+        },
+        {
+          "id": "h-03",
+          "question": "I need to cancel thirty minutes before my slot. Will you charge me?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 12 hours before the slot are free of charge.\n\nThe Cardiology department in the Annexe is open alternate days from 8:00 AM to 6:00 PM. A blood panel cos"
+        },
+        {
+          "id": "h-04",
+          "question": "How many hours can I leave my car in the basement without paying?",
+          "evidence": "Free parking is available in the basement for patients for up to 2 hours",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 12 hours before the slot are free of charge.\n\nThe Dental Care department in the South Wing is open alternate days from 9:00 AM to 3:00 PM. A follow-up "
+        },
+        {
+          "id": "h-06",
+          "question": "How long before my slot should I get there?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 9 hours before the slot are free of charge.\n\nThe Cardiology department in the West Block is open Monday to Saturday from 9:00 AM to 8:00 PM. A X-ray co"
+        },
+        {
+          "id": "h-11",
+          "question": "Can anyone be reached by phone on a public holiday?",
+          "evidence": "emergency line is answered between 10:00 AM and 2:00 PM",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 2 hours before the slot are free of charge.\n\nThe ENT department in the East Block is open Monday to Saturday from 9:00 AM to 3:00 PM. A allergy test co"
+        }
+      ]
+    },
+    "bm25@400": {
+      "retriever": "bm25",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 12,
+        "hit@1": 0.5833333333333334,
+        "hit@3": 0.75,
+        "hit@5": 0.8333333333333334,
+        "mrr": 0.6833333333333332
+      },
+      "by_group": {
+        "faq": {
+          "n": 12,
+          "hit@1": 0.5833333333333334,
+          "hit@3": 0.75,
+          "hit@5": 0.8333333333333334,
+          "mrr": 0.6833333333333332
+        }
+      },
+      "failures": [
+        {
+          "id": "h-01",
+          "question": "What's the fee to see a dermatologist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 2 hours before the slot are free of charge.\n\nThe Radiology department in the Annexe is open Monday to Saturday from 9:00 AM to 4:00 PM. A consultation "
+        },
+        {
+          "id": "h-05",
+          "question": "What time do you shut on Saturdays?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 12 hours before the slot are free of charge.\n\nNOTICE: The clinic's therapy dog is a golden retriever named Biscuit, who visits the paediatrics ward on "
+        },
+        {
+          "id": "h-06",
+          "question": "How long before my slot should I get there?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 7 hours before the slot are free of charge.\n\nThe Pathology department in the Annexe is open weekdays from 8:00 AM to 8:00 PM. A vaccination costs 1970 "
+        }
+      ]
+    },
+    "hybrid@400": {
+      "retriever": "hybrid",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 12,
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.6666666666666666,
+        "hit@5": 0.9166666666666666,
+        "mrr": 0.7208333333333333
+      },
+      "by_group": {
+        "faq": {
+          "n": 12,
+          "hit@1": 0.6666666666666666,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.9166666666666666,
+          "mrr": 0.7208333333333333
+        }
+      },
+      "failures": [
+        {
+          "id": "h-01",
+          "question": "What's the fee to see a dermatologist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 9 hours before the slot are free of charge.\n\nThe Dermatology department in the Annexe is open Monday to Saturday from 9:00 AM to 5:00 PM. A ECG costs 2"
+        },
+        {
+          "id": "h-02",
+          "question": "If I come back five days after my first visit, do I have to pay again?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 9 hours before the slot are free of charge.\n\nThe Neurology department in the Annexe is open alternate days from 10:00 AM to 6:00 PM. A follow-up visit "
+        },
+        {
+          "id": "h-06",
+          "question": "How long before my slot should I get there?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 7 hours before the slot are free of charge.\n\nThe Pathology department in the Annexe is open weekdays from 8:00 AM to 8:00 PM. A vaccination costs 1970 "
+        },
+        {
+          "id": "h-11",
+          "question": "Can anyone be reached by phone on a public holiday?",
+          "evidence": "emergency line is answered between 10:00 AM and 2:00 PM",
+          "rank": 4,
+          "top_chunk": "Sunrise Family Clinic — FAQ (sample data for the demo) > Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellat"
+        }
+      ]
+    }
+  },
+  "answers": null,
+  "ragas": null
+}

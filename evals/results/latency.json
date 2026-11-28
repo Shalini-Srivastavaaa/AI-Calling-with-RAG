@@ -1,0 +1,168 @@
+{
+  "generated": "2026-11-22T17:50:15",
+  "machine": {
+    "cpu": "Apple M5",
+    "cores_logical": 10,
+    "cores_physical": 10,
+    "ram_gb": 16.0,
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.11.18",
+    "onnxruntime": "1.32.0",
+    "onnxruntime_providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "fastembed": "0.9.1",
+    "numpy": "2.4.6",
+    "load_average_at_start": [
+      2.17,
+      2.03,
+      1.9
+    ],
+    "OMP_NUM_THREADS": "not set"
+  },
+  "args": {
+    "queries": 300,
+    "warmup": 20,
+    "per_call": 50,
+    "think_ms": 0,
+    "seed": 42,
+    "concurrency": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "corpus_mb": [
+      1.0
+    ],
+    "embedding": "local BAAI/bge-small-en-v1.5",
+    "search_mode": "hybrid"
+  },
+  "fewer_queries_than_minimum": false,
+  "model_load": {
+    "provider": "local",
+    "model": "BAAI/bge-small-en-v1.5",
+    "model_dir": "models",
+    "files_already_on_disk": true,
+    "model_variant_loaded": "Qdrant/bge-small-en-v1.5-onnx-Q (model_optimized.onnx)",
+    "session_providers_used": [
+      "CPUExecutionProvider"
+    ],
+    "first_load_ms": 345.1,
+    "first_load_includes_download": false,
+    "reload_from_disk_ms": 29.8,
+    "first_query_after_load_ms": 3.2
+  },
+  "corpora": [
+    {
+      "corpus_mb": 1.0,
+      "chunks": 1211,
+      "distinct_questions": 32,
+      "queries": 300,
+      "warmup_queries": 20,
+      "indexing": {
+        "seconds": 34.07,
+        "chunks_per_s": 35.5
+      },
+      "reader_open_and_keyword_index_ms": 41.5,
+      "components": {
+        "query_embedding": {
+          "n": 300,
+          "mean": 3.2,
+          "p50": 3.1,
+          "p95": 4.1,
+          "p99": 4.5,
+          "max": 4.5
+        },
+        "keyword_search": {
+          "n": 300,
+          "mean": 0.5,
+          "p50": 0.5,
+          "p95": 1.0,
+          "p99": 1.4,
+          "max": 1.5
+        },
+        "vector_search": {
+          "n": 300,
+          "mean": 0.1,
+          "p50": 0.1,
+          "p95": 0.1,
+          "p99": 0.1,
+          "max": 0.1
+        },
+        "full_search": {
+          "n": 300,
+          "mean": 3.9,
+          "p50": 3.8,
+          "p95": 5.4,
+          "p99": 5.9,
+          "max": 6.2
+        }
+      },
+      "concurrency": [
+        {
+          "calls": 1,
+          "queries": 50,
+          "wall_s": 0.254,
+          "throughput_qps": 196.8,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 50,
+            "mean": 5.1,
+            "p50": 5.1,
+            "p95": 6.0,
+            "p99": 6.4,
+            "max": 6.8
+          }
+        },
+        {
+          "calls": 5,
+          "queries": 250,
+          "wall_s": 0.456,
+          "throughput_qps": 548.6,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 250,
+            "mean": 8.9,
+            "p50": 8.9,
+            "p95": 11.0,
+            "p99": 12.3,
+            "max": 13.4
+          }
+        },
+        {
+          "calls": 10,
+          "queries": 500,
+          "wall_s": 0.995,
+          "throughput_qps": 502.4,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 500,
+            "mean": 19.5,
+            "p50": 18.3,
+            "p95": 34.0,
+            "p99": 44.3,
+            "max": 59.5
+          }
+        },
+        {
+          "calls": 20,
+          "queries": 1000,
+          "wall_s": 2.074,
+          "throughput_qps": 482.1,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 1000,
+            "mean": 40.6,
+            "p50": 38.7,
+            "p95": 65.2,
+            "p99": 78.5,
+            "max": 109.5
+          }
+        }
+      ]
+    }
+  ]
+}

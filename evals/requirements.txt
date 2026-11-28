@@ -1,0 +1,6 @@
+# Extra packages for the evals only (not needed by the app or the Docker images):
+#   pip install -r evals/requirements.txt     (or build evals/Dockerfile)
+-r ../backend/requirements.txt
+ragas==0.4.4          # tested version; LangchainLLMWrapper is deprecated here and goes in a later release
+langchain-google-genai==4.5.3
+langchain-openai==1.8.5

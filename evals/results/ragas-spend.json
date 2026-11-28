@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "name": "smoke",
+      "cap_usd": 2.0,
+      "calls": 18,
+      "calls_without_usage": 0,
+      "input_tokens": 17503,
+      "output_tokens": 1185,
+      "cost_usd": 0.003336,
+      "unconfirmed_usd": 0.0,
+      "earlier_runs_usd": 0.0,
+      "total_usd": 0.003336
+    },
+    {
+      "name": "full",
+      "cap_usd": 2.0,
+      "calls": 580,
+      "calls_without_usage": 0,
+      "input_tokens": 559086,
+      "output_tokens": 36096,
+      "cost_usd": 0.105521,
+      "unconfirmed_usd": 0.0,
+      "earlier_runs_usd": 0.003336,
+      "total_usd": 0.108857
+    }
+  ]
+}

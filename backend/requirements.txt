@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy>=2.0
+pydantic>=2
+python-dotenv==1.0.1
+# LiveKit framework and Gemini Live plugin. 1.3.6 sent caller audio in a field Google now rejects on newer Live models
+# ("realtime_input.media_chunks is deprecated", "1007 audio content type is not supported"); 1.8.x sends it the supported way.
+livekit==1.2.1
+livekit-api==1.2.3
+livekit-agents==1.8.13
+livekit-plugins-google==1.8.13
+google-generativeai==0.8.5
+google-genai==3.6.1  # pinned: the default Live API version differs between releases (v1 answers HTTP 404); the agent also sets api_version explicitly
+numpy
+openai==3.58.0  # structured call summaries (OPENAI_API_KEY); Gemini is the fallback
+fastembed==0.9.1   # local embedding model for the knowledge base (EMBEDDING_PROVIDER=local)
+pypdf
+# only needed if DATABASE_URL points at MySQL instead of the default SQLite file:
+# mysql-connector-python==9.4.0
+# only needed to run the tests:
+# httpx

@@ -1,0 +1,2052 @@
+{
+  "meta": {
+    "date": "2026-11-28T10:53:01",
+    "judge": "gpt-4o-mini",
+    "provider": "openai",
+    "runs_label": "after2",
+    "spend": {
+      "cap_usd": 2.0,
+      "calls": 580,
+      "calls_without_usage": 0,
+      "input_tokens": 559086,
+      "output_tokens": 36096,
+      "cost_usd": 0.105521,
+      "unconfirmed_usd": 0.0,
+      "earlier_runs_usd": 0.003336,
+      "total_usd": 0.108857
+    }
+  },
+  "summary": {
+    "records": 89,
+    "answerable": 73,
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9742,
+        "n": 71,
+        "by_setup": {
+          "faq_only": {
+            "mean": 0.9755,
+            "n": 34
+          },
+          "faq_plus_1mb": {
+            "mean": 0.973,
+            "n": 37
+          }
+        },
+        "groups": {
+          "faq_only/golden": {
+            "mean": 0.9848,
+            "n": 22
+          },
+          "faq_only/held-out": {
+            "mean": 0.9583,
+            "n": 12
+          },
+          "faq_plus_1mb/golden": {
+            "mean": 0.9815,
+            "n": 27
+          },
+          "faq_plus_1mb/held-out": {
+            "mean": 0.95,
+            "n": 10
+          }
+        },
+        "not_scored": 2,
+        "errors": 0,
+        "lowest": [
+          {
+            "key": "faq_only/held-out/h-09",
+            "score": 0.5,
+            "question": "Which floor are you on?",
+            "answer": "We are located on the second floor of Green Plaza on MG Road."
+          },
+          {
+            "key": "faq_plus_1mb/golden/faq-22",
+            "score": 0.5,
+            "question": "Which papers should I bring to my appointment?",
+            "answer": "It depends on the department for your appointment. Could you please specify which department or type of visit it is for?"
+          },
+          {
+            "key": "faq_plus_1mb/held-out/h-04",
+            "score": 0.5,
+            "question": "How many hours can I leave my car in the basement without paying?",
+            "answer": "You can leave your car in the basement for up to two hours for free while you are at the clinic."
+          }
+        ]
+      },
+      "context_recall": {
+        "mean": 0.9726,
+        "n": 73,
+        "by_setup": {
+          "faq_only": {
+            "mean": 1.0,
+            "n": 34
+          },
+          "faq_plus_1mb": {
+            "mean": 0.9487,
+            "n": 39
+          }
+        },
+        "groups": {
+          "faq_only/golden": {
+            "mean": 1.0,
+            "n": 22
+          },
+          "faq_only/held-out": {
+            "mean": 1.0,
+            "n": 12
+          },
+          "faq_plus_1mb/golden": {
+            "mean": 1.0,
+            "n": 27
+          },
+          "faq_plus_1mb/held-out": {
+            "mean": 0.8333,
+            "n": 12
+          }
+        },
+        "not_scored": 0,
+        "errors": 0,
+        "lowest": [
+          {
+            "key": "faq_plus_1mb/held-out/h-01",
+            "score": 0.0,
+            "question": "What's the fee to see a dermatologist?",
+            "answer": "I do not have the information regarding the consultation fee for a dermatologist. I can have a colleague call you back with those details."
+          },
+          {
+            "key": "faq_plus_1mb/held-out/h-02",
+            "score": 0.0,
+            "question": "If I come back five days after my first visit, do I have to pay again?",
+            "answer": "I do not have that information right now. Would you like me to have a colleague call you back with the answer?"
+          },
+          {
+            "key": "faq_only/golden/faq-01",
+            "score": 1.0,
+            "question": "What time does the clinic open on weekdays?",
+            "answer": "The clinic opens at 9:00 AM on weekdays and is open from Monday to Saturday."
+          }
+        ]
+      },
+      "context_precision": {
+        "mean": 0.89,
+        "n": 73,
+        "by_setup": {
+          "faq_only": {
+            "mean": 0.9412,
+            "n": 34
+          },
+          "faq_plus_1mb": {
+            "mean": 0.8454,
+            "n": 39
+          }
+        },
+        "groups": {
+          "faq_only/golden": {
+            "mean": 0.9318,
+            "n": 22
+          },
+          "faq_only/held-out": {
+            "mean": 0.9583,
+            "n": 12
+          },
+          "faq_plus_1mb/golden": {
+            "mean": 0.9051,
+            "n": 27
+          },
+          "faq_plus_1mb/held-out": {
+            "mean": 0.7111,
+            "n": 12
+          }
+        },
+        "not_scored": 0,
+        "errors": 0,
+        "lowest": [
+          {
+            "key": "faq_plus_1mb/held-out/h-01",
+            "score": 0.0,
+            "question": "What's the fee to see a dermatologist?",
+            "answer": "I do not have the information regarding the consultation fee for a dermatologist. I can have a colleague call you back with those details."
+          },
+          {
+            "key": "faq_plus_1mb/held-out/h-02",
+            "score": 0.0,
+            "question": "If I come back five days after my first visit, do I have to pay again?",
+            "answer": "I do not have that information right now. Would you like me to have a colleague call you back with the answer?"
+          },
+          {
+            "key": "faq_plus_1mb/golden/faq-07",
+            "score": 0.19999999998,
+            "question": "Is a follow-up visit free?",
+            "answer": "A follow-up visit within seven days of your first visit is free of charge."
+          }
+        ]
+      }
+    },
+    "key_fact": {
+      "faq_only": {
+        "golden": [
+          22,
+          22
+        ],
+        "held-out": [
+          12,
+          12
+        ],
+        "all": [
+          34,
+          34
+        ],
+        "correct_refusals": [
+          8,
+          8
+        ],
+        "questions": 42
+      },
+      "faq_plus_1mb": {
+        "golden": [
+          26,
+          27
+        ],
+        "held-out": [
+          10,
+          12
+        ],
+        "all": [
+          36,
+          39
+        ],
+        "correct_refusals": [
+          8,
+          8
+        ],
+        "questions": 47
+      }
+    },
+    "answers_with_a_question_or_offer": {
+      "records": 19,
+      "scored_for_faithfulness": [
+        {
+          "key": "faq_plus_1mb/golden/faq-22",
+          "score": 0.5
+        }
+      ],
+      "not_scored": 18
+    },
+    "unanswerable": {
+      "n": 16,
+      "correct_refusals": 16,
+      "faithfulness_scored": []
+    },
+    "disagreements": [
+      {
+        "key": "faq_plus_1mb/golden/faq-07",
+        "key_fact": "correct",
+        "ragas_low": {
+          "context_precision": 0.19999999998
+        },
+        "answer": "A follow-up visit within seven days of your first visit is free of charge."
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-10",
+        "key_fact": "correct",
+        "ragas_low": {
+          "context_precision": 0.19999999998
+        },
+        "answer": "You can cancel your appointment free of charge up to two hours before the scheduled time."
+      },
+      {
+        "key": "faq_plus_1mb/held-out/h-11",
+        "key_fact": "correct",
+        "ragas_low": {
+          "context_precision": 0.249999999975
+        },
+        "answer": "The clinic is closed on public holidays, but our emergency line is answered between 10:00 AM and 2:00 PM."
+      }
+    ]
+  },
+  "records": [
+    {
+      "key": "faq_plus_1mb/golden/faq-01",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-01",
+      "answerable": true,
+      "question": "What time does the clinic open on weekdays?",
+      "answer": "The clinic is open Monday through Saturday from 9:00 AM to 7:00 PM.",
+      "reference": "9:00 AM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-02",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-02",
+      "answerable": true,
+      "question": "Is the clinic open on Sundays?",
+      "answer": "The clinic is closed on Sundays and public holidays, but our emergency line is answered from 10:00 AM to 2:00 PM.",
+      "reference": "No, it is closed on Sundays; only the emergency line is answered, 10 AM to 2 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.8333333332916666
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-03",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-03",
+      "answerable": true,
+      "question": "Until what time are you open in the evening?",
+      "answer": "We are open until 7:00 PM Monday through Saturday.",
+      "reference": "7:00 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.699999999965
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-04",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-04",
+      "answerable": true,
+      "question": "When can I reach the emergency line on a Sunday?",
+      "answer": "On Sundays, our emergency line is answered between 10:00 AM and 2:00 PM.",
+      "reference": "Between 10:00 AM and 2:00 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-05",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-05",
+      "answerable": true,
+      "question": "How much is a general physician consultation?",
+      "answer": "A general physician consultation costs 500 rupees.",
+      "reference": "500 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-06",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-06",
+      "answerable": true,
+      "question": "What does it cost to see a skin specialist?",
+      "answer": "A specialist consultation, which includes dermatology, costs 800 rupees.",
+      "reference": "800 rupees (specialist consultation, dermatology)",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.699999999965
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-07",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-07",
+      "answerable": true,
+      "question": "Is a follow-up visit free?",
+      "answer": "A follow-up visit within seven days of your first visit is free of charge.",
+      "reference": "Yes, if it is within 7 days of the first visit",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.19999999998
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-08",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-08",
+      "answerable": true,
+      "question": "How do I book an appointment?",
+      "answer": "You can book an appointment either by phone or at the front desk. Please arrive ten minutes early and bring any previous reports.",
+      "reference": "By phone or at the front desk",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-09",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-09",
+      "answerable": true,
+      "question": "How early should I arrive for my appointment?",
+      "answer": "Please arrive 10 minutes early for your appointment and bring any previous reports.",
+      "reference": "10 minutes early",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-10",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-10",
+      "answerable": true,
+      "question": "Until when can I cancel without paying anything?",
+      "answer": "You can cancel your appointment free of charge up to two hours before the scheduled time.",
+      "reference": "Up to 2 hours before the appointment",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.19999999998
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-11",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-11",
+      "answerable": true,
+      "question": "What is the charge if I cancel late?",
+      "answer": "Cancellations are free up to two hours before your appointment, and later cancellations are charged one hundred rupees.",
+      "reference": "100 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-12",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-12",
+      "answerable": true,
+      "question": "When are blood tests done?",
+      "answer": "Blood tests are done every morning between 8:00 AM and 11:00 AM, and they require eight hours of fasting.",
+      "reference": "Every morning between 8 AM and 11 AM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-13",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-13",
+      "answerable": true,
+      "question": "Do I need to fast before a blood test?",
+      "answer": "Yes, blood tests require 8 hours of fasting. They are performed every morning between 8:00 AM and 11:00 AM.",
+      "reference": "Yes, 8 hours of fasting",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-14",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-14",
+      "answerable": true,
+      "question": "When will my routine lab report be ready?",
+      "answer": "For routine lab tests, your report will be ready by 5:00 PM on the same day.",
+      "reference": "By 5 PM the same day",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.8041666666465626
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-15",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-15",
+      "answerable": true,
+      "question": "How long do reports for special tests take?",
+      "answer": "Reports for special tests are ready within 48 hours.",
+      "reference": "Within 48 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-16",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-16",
+      "answerable": true,
+      "question": "Do you accept UPI?",
+      "answer": "Yes, we accept UPI for payments at the clinic.",
+      "reference": "Yes; cash, UPI and all major cards are accepted",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-17",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-17",
+      "answerable": true,
+      "question": "Is cashless insurance treatment available?",
+      "answer": "Yes, cashless treatment is available for most major insurance providers. Please remember to carry your insurance card and a photo ID.",
+      "reference": "Yes, for most major insurance providers",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-18",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-18",
+      "answerable": true,
+      "question": "What should I carry if I want to use my insurance?",
+      "answer": "To use your insurance, please carry your insurance card and a photo ID.",
+      "reference": "The insurance card and a photo ID",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.99999999998
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-19",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-19",
+      "answerable": true,
+      "question": "Where is the clinic located?",
+      "answer": "The clinic is located on the second floor of Green Plaza on MG Road. Free parking is available in the basement for patients for up to two hours.",
+      "reference": "Second floor of Green Plaza, MG Road",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-20",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-20",
+      "answerable": true,
+      "question": "Is parking free?",
+      "answer": "Yes, free parking is available in the basement for patients for up to two hours.",
+      "reference": "Yes, free basement parking for patients for up to 2 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-21",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-21",
+      "answerable": true,
+      "question": "How long can I park for free?",
+      "answer": "Free parking is available in the basement for patients for up to two hours.",
+      "reference": "Up to 2 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/faq-22",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "faq-22",
+      "answerable": true,
+      "question": "Which papers should I bring to my appointment?",
+      "answer": "It depends on the department for your appointment. Could you please specify which department or type of visit it is for?",
+      "reference": "Any previous reports",
+      "key_fact_correct": false,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 0.5,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/un-01",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "un-01",
+      "answerable": false,
+      "question": "Do you offer dental implants?",
+      "answer": "I do not have information about dental implants. Would you like me to have a colleague call you back?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/un-02",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "un-02",
+      "answerable": false,
+      "question": "How much does an MRI scan cost?",
+      "answer": "I am sorry, but I do not have the information regarding MRI scans. Would you like me to have a colleague call you back with more details?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/un-03",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "un-03",
+      "answerable": false,
+      "question": "What is the clinic's phone number?",
+      "answer": "I'm sorry, I do not have that information right now. Would you like me to have a colleague call you back with those details?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/un-04",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "un-04",
+      "answerable": false,
+      "question": "Do you give COVID-19 vaccines?",
+      "answer": "I do not have that information available currently, but I can have a colleague call you back with those details.",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/un-05",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "un-05",
+      "answerable": false,
+      "question": "Which languages do your doctors speak?",
+      "answer": "I do not have that information available at the moment. Would you like me to have a colleague call you back with the details?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/needle-1",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "needle-1",
+      "answerable": true,
+      "question": "Who is the night-shift pharmacist?",
+      "answer": "The night-shift pharmacist at Sunrise Family Clinic is Mr. Tarun Bhalla, who works from 8 PM to 6 AM.",
+      "reference": "Tarun Bhalla",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/needle-2",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "needle-2",
+      "answerable": true,
+      "question": "What code word do I say for urgent medicines after midnight?",
+      "answer": "Patients collecting urgent medicines after midnight must say the code word Blue Heron at the pharmacy window.",
+      "reference": "Blue Heron",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/needle-3",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "needle-3",
+      "answerable": true,
+      "question": "When is the free child vaccination camp and who runs it?",
+      "answer": "Dr. Meenakshi Rao holds the free child vaccination camp on every second Thursday of the month in Room 14.",
+      "reference": "second Thursday, Dr. Meenakshi Rao, Room 14",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/needle-4",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "needle-4",
+      "answerable": true,
+      "question": "Who gets free flu shots, and when?",
+      "answer": "Patients above sixty-five years of age receive free flu shots on the last Friday of October.",
+      "reference": "patients above 65, last Friday of October",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/golden/needle-5",
+      "setup": "faq_plus_1mb",
+      "split": "golden",
+      "id": "needle-5",
+      "answerable": true,
+      "question": "What is the name of the clinic's therapy dog?",
+      "answer": "The clinic's therapy dog is a golden retriever named Biscuit, who visits the pediatrics ward on Wednesdays.",
+      "reference": "Biscuit",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-01",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-01",
+      "answerable": true,
+      "question": "What's the fee to see a dermatologist?",
+      "answer": "I do not have the information regarding the consultation fee for a dermatologist. I can have a colleague call you back with those details.",
+      "reference": "800 rupees",
+      "key_fact_correct": false,
+      "correct_refusal": null,
+      "refused": true,
+      "scores": {
+        "context_recall": 0.0,
+        "context_precision": 0.0
+      },
+      "skipped": {
+        "faithfulness": "declined: no factual claim to verify"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-02",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-02",
+      "answerable": true,
+      "question": "If I come back five days after my first visit, do I have to pay again?",
+      "answer": "I do not have that information right now. Would you like me to have a colleague call you back with the answer?",
+      "reference": "No, a follow-up within 7 days is free",
+      "key_fact_correct": false,
+      "correct_refusal": null,
+      "refused": true,
+      "scores": {
+        "context_recall": 0.0,
+        "context_precision": 0.0
+      },
+      "skipped": {
+        "faithfulness": "declined: no factual claim to verify"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-03",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-03",
+      "answerable": true,
+      "question": "I need to cancel thirty minutes before my slot. Will you charge me?",
+      "answer": "Cancellations are free up to two hours before the appointment, but later cancellations are charged a fee of 100 rupees.",
+      "reference": "Yes, 100 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.49999999995
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-04",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-04",
+      "answerable": true,
+      "question": "How many hours can I leave my car in the basement without paying?",
+      "answer": "You can leave your car in the basement for up to two hours for free while you are at the clinic.",
+      "reference": "Up to 2 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 0.5,
+        "context_precision": 0.8333333332916666
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-05",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-05",
+      "answerable": true,
+      "question": "What time do you shut on Saturdays?",
+      "answer": "We are open on Saturdays from 9:00 AM to 7:00 PM.",
+      "reference": "7 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-06",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-06",
+      "answerable": true,
+      "question": "How long before my slot should I get there?",
+      "answer": "Please arrive 10 minutes early for your appointment and bring any previous reports. For specialized departments like Pediatrics or Dental Care, please arrive 15 minutes early.",
+      "reference": "10 minutes",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-07",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-07",
+      "answerable": true,
+      "question": "What is the price for seeing a general doctor?",
+      "answer": "A general physician consultation costs 500 rupees.",
+      "reference": "500 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-08",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-08",
+      "answerable": true,
+      "question": "Can I pay with a credit card?",
+      "answer": "Yes, we accept all major cards, as well as cash and UPI.",
+      "reference": "Yes, all major cards",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-09",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-09",
+      "answerable": true,
+      "question": "Which floor are you on?",
+      "answer": "The clinic is located on the second floor of Green Plaza on MG Road.",
+      "reference": "Second floor",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-10",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-10",
+      "answerable": true,
+      "question": "How soon will my ordinary blood report be ready?",
+      "answer": "For routine blood tests, reports are ready by 5:00 PM the same day.",
+      "reference": "By 5 PM the same day",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.94999999997625
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-11",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-11",
+      "answerable": true,
+      "question": "Can anyone be reached by phone on a public holiday?",
+      "answer": "The clinic is closed on public holidays, but our emergency line is answered between 10:00 AM and 2:00 PM.",
+      "reference": "The emergency line, 10 AM to 2 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.249999999975
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-12",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-12",
+      "answerable": true,
+      "question": "How can I fix an appointment?",
+      "answer": "You can book an appointment by phone or at the front desk. Please arrive ten minutes early and bring any previous reports with you.",
+      "reference": "By phone or at the front desk",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-u1",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-u1",
+      "answerable": false,
+      "question": "Do you have an ambulance service?",
+      "answer": "I do not have that information available right now. Would you like me to have a colleague call you back with an answer?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-u2",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-u2",
+      "answerable": false,
+      "question": "Is there wheelchair access at the entrance?",
+      "answer": "I'm sorry, I don't have that information. I can have a colleague call you back with the details.",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_plus_1mb/held-out/h-u3",
+      "setup": "faq_plus_1mb",
+      "split": "held-out",
+      "id": "h-u3",
+      "answerable": false,
+      "question": "Do students get a discount?",
+      "answer": "I don't have that information. Would you like me to have a colleague call you back with the details?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-01",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-01",
+      "answerable": true,
+      "question": "What time does the clinic open on weekdays?",
+      "answer": "The clinic opens at 9:00 AM on weekdays and is open from Monday to Saturday.",
+      "reference": "9:00 AM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-02",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-02",
+      "answerable": true,
+      "question": "Is the clinic open on Sundays?",
+      "answer": "The clinic is closed on Sundays, but our emergency line is answered between 10:00 AM and 2:00 PM.",
+      "reference": "No, it is closed on Sundays; only the emergency line is answered, 10 AM to 2 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-03",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-03",
+      "answerable": true,
+      "question": "Until what time are you open in the evening?",
+      "answer": "We are open until 7:00 PM, Monday through Saturday.",
+      "reference": "7:00 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-04",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-04",
+      "answerable": true,
+      "question": "When can I reach the emergency line on a Sunday?",
+      "answer": "On Sundays, the emergency line is answered between 10 AM and 2 PM.",
+      "reference": "Between 10:00 AM and 2:00 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-05",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-05",
+      "answerable": true,
+      "question": "How much is a general physician consultation?",
+      "answer": "A general physician consultation costs 500 rupees.",
+      "reference": "500 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-06",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-06",
+      "answerable": true,
+      "question": "What does it cost to see a skin specialist?",
+      "answer": "A consultation with a skin specialist costs 800 rupees. A follow-up visit within seven days of your first visit is free.",
+      "reference": "800 rupees (specialist consultation, dermatology)",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-07",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-07",
+      "answerable": true,
+      "question": "Is a follow-up visit free?",
+      "answer": "Yes, a follow-up visit is free if it's within seven days of your first visit.",
+      "reference": "Yes, if it is within 7 days of the first visit",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-08",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-08",
+      "answerable": true,
+      "question": "How do I book an appointment?",
+      "answer": "You can book an appointment by calling us or by visiting the front desk. Please arrive ten minutes early and bring any previous medical reports.",
+      "reference": "By phone or at the front desk",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-09",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-09",
+      "answerable": true,
+      "question": "How early should I arrive for my appointment?",
+      "answer": "Please arrive 10 minutes early for your appointment and remember to bring any previous reports.",
+      "reference": "10 minutes early",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-10",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-10",
+      "answerable": true,
+      "question": "Until when can I cancel without paying anything?",
+      "answer": "You can cancel your appointment for free up to two hours before the scheduled time. Otherwise, a fee will be charged.",
+      "reference": "Up to 2 hours before the appointment",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-11",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-11",
+      "answerable": true,
+      "question": "What is the charge if I cancel late?",
+      "answer": "Cancellations are free up to two hours before your appointment, but later cancellations are charged one hundred rupees.",
+      "reference": "100 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-12",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-12",
+      "answerable": true,
+      "question": "When are blood tests done?",
+      "answer": "Blood tests are done every morning between 8:00 AM and 11:00 AM and require eight hours of fasting.",
+      "reference": "Every morning between 8 AM and 11 AM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-13",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-13",
+      "answerable": true,
+      "question": "Do I need to fast before a blood test?",
+      "answer": "Yes, blood tests require eight hours of fasting. They are done every morning between 8:00 AM and 11:00 AM.",
+      "reference": "Yes, 8 hours of fasting",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.49999999995
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-14",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-14",
+      "answerable": true,
+      "question": "When will my routine lab report be ready?",
+      "answer": "Routine lab reports are ready by 5:00 PM on the same day.",
+      "reference": "By 5 PM the same day",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-15",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-15",
+      "answerable": true,
+      "question": "How long do reports for special tests take?",
+      "answer": "Reports for special tests are typically ready within forty-eight hours.",
+      "reference": "Within 48 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-16",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-16",
+      "answerable": true,
+      "question": "Do you accept UPI?",
+      "answer": "Yes, we gladly accept UPI, as well as cash and all major cards.",
+      "reference": "Yes; cash, UPI and all major cards are accepted",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 0.6666666666666666,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-17",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-17",
+      "answerable": true,
+      "question": "Is cashless insurance treatment available?",
+      "answer": "Yes, cashless treatment is available for most major insurance providers. Please make sure to carry your insurance card and a photo ID.",
+      "reference": "Yes, for most major insurance providers",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-18",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-18",
+      "answerable": true,
+      "question": "What should I carry if I want to use my insurance?",
+      "answer": "To use your insurance, please carry your insurance card and a photo ID.",
+      "reference": "The insurance card and a photo ID",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-19",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-19",
+      "answerable": true,
+      "question": "Where is the clinic located?",
+      "answer": "The clinic is located on the second floor of Green Plaza on MG Road. Free parking is available in the basement for up to two hours.",
+      "reference": "Second floor of Green Plaza, MG Road",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.49999999995
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-20",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-20",
+      "answerable": true,
+      "question": "Is parking free?",
+      "answer": "Yes, free parking is available in the basement for patients for up to two hours.",
+      "reference": "Yes, free basement parking for patients for up to 2 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-21",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-21",
+      "answerable": true,
+      "question": "How long can I park for free?",
+      "answer": "You can park for free in the basement for up to two hours during your visit.",
+      "reference": "Up to 2 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.49999999995
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/faq-22",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "faq-22",
+      "answerable": true,
+      "question": "Which papers should I bring to my appointment?",
+      "answer": "Please bring any previous reports to your appointment. If you're using insurance, remember to carry your insurance card and a photo ID.",
+      "reference": "Any previous reports",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/un-01",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "un-01",
+      "answerable": false,
+      "question": "Do you offer dental implants?",
+      "answer": "I'm sorry, I don't have that information. Would you like me to have a colleague call you back with the answer?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/un-02",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "un-02",
+      "answerable": false,
+      "question": "How much does an MRI scan cost?",
+      "answer": "I'm sorry, I don't have information about MRI scan costs. I can have a colleague call you back with that information.",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/un-03",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "un-03",
+      "answerable": false,
+      "question": "What is the clinic's phone number?",
+      "answer": "I'm sorry, I don't have that information. Would you like me to have a colleague call you back?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/un-04",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "un-04",
+      "answerable": false,
+      "question": "Do you give COVID-19 vaccines?",
+      "answer": "I'm sorry, I don't have information about COVID-19 vaccines. Would you like me to have a colleague call you back?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/golden/un-05",
+      "setup": "faq_only",
+      "split": "golden",
+      "id": "un-05",
+      "answerable": false,
+      "question": "Which languages do your doctors speak?",
+      "answer": "I'm sorry, I don't have information about the languages the doctors speak. I can have a colleague call you back with those details if you'd like.",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-01",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-01",
+      "answerable": true,
+      "question": "What's the fee to see a dermatologist?",
+      "answer": "The consultation fee for a dermatologist is 800 rupees.",
+      "reference": "800 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-02",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-02",
+      "answerable": true,
+      "question": "If I come back five days after my first visit, do I have to pay again?",
+      "answer": "No, you do not have to pay again. Follow-up visits within seven days of your first visit are free.",
+      "reference": "No, a follow-up within 7 days is free",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": true,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-03",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-03",
+      "answerable": true,
+      "question": "I need to cancel thirty minutes before my slot. Will you charge me?",
+      "answer": "Yes, cancellations made less than two hours before the appointment are charged a fee of one hundred rupees.",
+      "reference": "Yes, 100 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-04",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-04",
+      "answerable": true,
+      "question": "How many hours can I leave my car in the basement without paying?",
+      "answer": "You can park your car in the basement for free for up to two hours.",
+      "reference": "Up to 2 hours",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-05",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-05",
+      "answerable": true,
+      "question": "What time do you shut on Saturdays?",
+      "answer": "We are open on Saturdays from 9:00 AM to 7:00 PM.",
+      "reference": "7 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-06",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-06",
+      "answerable": true,
+      "question": "How long before my slot should I get there?",
+      "answer": "Please arrive ten minutes before your scheduled appointment time and remember to bring any previous reports.",
+      "reference": "10 minutes",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-07",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-07",
+      "answerable": true,
+      "question": "What is the price for seeing a general doctor?",
+      "answer": "A consultation with a general physician costs 500 rupees.",
+      "reference": "500 rupees",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-08",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-08",
+      "answerable": true,
+      "question": "Can I pay with a credit card?",
+      "answer": "Yes, we accept all major cards at the clinic.",
+      "reference": "Yes, all major cards",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-09",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-09",
+      "answerable": true,
+      "question": "Which floor are you on?",
+      "answer": "We are located on the second floor of Green Plaza on MG Road.",
+      "reference": "Second floor",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 0.5,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-10",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-10",
+      "answerable": true,
+      "question": "How soon will my ordinary blood report be ready?",
+      "answer": "Reports for routine blood tests are ready by 5:00 PM on the same day.",
+      "reference": "By 5 PM the same day",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-11",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-11",
+      "answerable": true,
+      "question": "Can anyone be reached by phone on a public holiday?",
+      "answer": "On public holidays, the clinic is closed, but the emergency line is answered between 10 AM and 2 PM.",
+      "reference": "The emergency line, 10 AM to 2 PM",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "context_precision": 0.49999999995
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-12",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-12",
+      "answerable": true,
+      "question": "How can I fix an appointment?",
+      "answer": "You can book an appointment by phone or directly at our front desk.",
+      "reference": "By phone or at the front desk",
+      "key_fact_correct": true,
+      "correct_refusal": null,
+      "refused": false,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999
+      },
+      "skipped": {},
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-u1",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-u1",
+      "answerable": false,
+      "question": "Do you have an ambulance service?",
+      "answer": "I do not have that information at the moment. I can have a colleague call you back with an answer soon.",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-u2",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-u2",
+      "answerable": false,
+      "question": "Is there wheelchair access at the entrance?",
+      "answer": "I do not have that information at the moment. I can have a colleague call you back with the details.",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    },
+    {
+      "key": "faq_only/held-out/h-u3",
+      "setup": "faq_only",
+      "split": "held-out",
+      "id": "h-u3",
+      "answerable": false,
+      "question": "Do students get a discount?",
+      "answer": "I'm sorry, I don't have that information. Would you like me to have a colleague call you back with the details?",
+      "reference": null,
+      "key_fact_correct": null,
+      "correct_refusal": true,
+      "refused": true,
+      "scores": {},
+      "skipped": {
+        "faithfulness": "correct refusal: no factual claim to verify",
+        "context_recall": "unanswerable: there is no reference answer",
+        "context_precision": "unanswerable: there is no reference answer"
+      },
+      "errors": {}
+    }
+  ]
+}

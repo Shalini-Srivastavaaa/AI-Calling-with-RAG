@@ -1,0 +1,459 @@
+{
+  "note": "random-sample verdicts were decided before the judge's verdicts were shown; I later checked the saved records, with the verdicts visible",
+  "seed": 42,
+  "criteria": {
+    "context_precision": "1 if the passage contains information that supports the reference answer to that question",
+    "faithfulness": "1 if the statement can be directly inferred from the retrieved passages"
+  },
+  "population": {
+    "precision": 365,
+    "precision_useful": 85,
+    "faithfulness": 157,
+    "faithfulness_supported": 153
+  },
+  "precision": {
+    "agreed": 20,
+    "n": 20,
+    "judge_positive": 3,
+    "reviewer_positive": 3,
+    "items": [
+      {
+        "n": "P1",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_plus_1mb/held-out/h-05",
+        "question": "What time do you shut on Saturdays?",
+        "reference": "7 PM",
+        "passage": "[Source: handbook.txt]\nSunrise Family Clinic - Operations Handbook\n65 years of age on the last Friday of October.\n\nThe Dental Care department in the North Wing is open Monday to Friday from 9:00 AM to 4:00 PM. A hearing test costs 529 rupees and the result is shared within 2 hours. Patients should wear loose, comfortable clothing. Reference note 32843: appointments are confirmed by SMS, and cancellations made 4 hours before the slot are free of charge.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the operating hours of the clinic on Saturdays. It only mentions the hours for the Dental Care department from Monday to Friday, making it unhelpful in determining the answer."
+      },
+      {
+        "n": "P2",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/golden/faq-12",
+        "question": "When are blood tests done?",
+        "reference": "Every morning between 8 AM and 11 AM",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Lab tests\nBlood tests are done every morning between 8:00 AM and 11:00 AM and require 8 hours of fasting. Reports are ready by 5:00 PM the same day for routine tests and within 48 hours for special tests.",
+        "judge": 1,
+        "judge_reason": "The provided context clearly states that blood tests are done every morning between 8:00 AM and 11:00 AM, which directly supports the answer given."
+      },
+      {
+        "n": "P3",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-03",
+        "question": "Until what time are you open in the evening?",
+        "reference": "7:00 PM",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Lab tests\nBlood tests are done every morning between 8:00 AM and 11:00 AM and require 8 hours of fasting. Reports are ready by 5:00 PM the same day for routine tests and within 48 hours for special tests.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the evening hours of operation for the clinic. It only mentions the timing for blood tests and report readiness, which does not help in answering the question about evening hours."
+      },
+      {
+        "n": "P4",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/held-out/h-07",
+        "question": "What is the price for seeing a general doctor?",
+        "reference": "500 rupees",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations are free up to 2 hours before the appointment; later cancellations are charged 100 rupees.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the price for seeing a general doctor. It only discusses appointment booking and cancellation policies, which are not relevant to the question about the price."
+      },
+      {
+        "n": "P5",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/held-out/h-04",
+        "question": "How many hours can I leave my car in the basement without paying?",
+        "reference": "Up to 2 hours",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations are free up to 2 hours before the appointment; later cancellations are charged 100 rupees.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information related to parking regulations or time limits for leaving a car in the basement. It only discusses appointment-related information for a clinic, which is not relevant to the question."
+      },
+      {
+        "n": "P6",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/held-out/h-01",
+        "question": "What's the fee to see a dermatologist?",
+        "reference": "800 rupees",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Payments and insurance\nWe accept cash, UPI and all major cards. Cashless treatment is available for most major insurance providers; please carry your insurance card and a photo ID.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any specific information regarding the fee to see a dermatologist. It only mentions payment methods accepted by the clinic without stating any actual fees."
+      },
+      {
+        "n": "P7",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-15",
+        "question": "How long do reports for special tests take?",
+        "reference": "Within 48 hours",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Consultation fees\nA general physician consultation costs 500 rupees. A specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees. A follow-up visit within 7 days of the first visit is free.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the duration for reports of special tests. It only discusses consultation fees and does not address the question asked."
+      },
+      {
+        "n": "P8",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-11",
+        "question": "What is the charge if I cancel late?",
+        "reference": "100 rupees",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Location and parking\nThe clinic is on the second floor of Green Plaza, MG Road. Free parking is available in the basement for patients for up to 2 hours.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information related to cancellation charges or policies. It only discusses the location and parking details of the clinic, which is irrelevant to the question about late cancellation charges."
+      },
+      {
+        "n": "P9",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_plus_1mb/held-out/h-09",
+        "question": "Which floor are you on?",
+        "reference": "Second floor",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Opening hours\nThe clinic is open Monday to Saturday, 9:00 AM to 7:00 PM. On Sundays and public holidays the clinic is closed, but the emergency line is answered between 10:00 AM and 2:00 PM.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the specific floor of the clinic, making it unhelpful in determining the answer to the question about which floor is being referred to."
+      },
+      {
+        "n": "P10",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_plus_1mb/golden/faq-22",
+        "question": "Which papers should I bring to my appointment?",
+        "reference": "Any previous reports",
+        "passage": "[Source: handbook.txt]\nSunrise Family Clinic - Operations Handbook\nmade 6 hours before the slot are free of charge.\n\nThe Pathology department in the South Wing is open Monday, Wednesday and Friday from 9:00 AM to 6:00 PM. A follow-up visit costs 1773 rupees and the result is shared within 48 hours. Patients should carry a photo ID and the insurance card. Reference note 63125: appointments are confirmed by SMS, and cancellations made 7 hours before the slot are free of charge.",
+        "judge": 0,
+        "judge_reason": "The context provides information about the necessary documents for an appointment at the Sunrise Family Clinic, specifically mentioning that patients should carry a photo ID and an insurance card. However, it does not mention anything about bringing previous reports, making the context not directly useful for arriving at the given answer."
+      },
+      {
+        "n": "P11",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-09",
+        "question": "How early should I arrive for my appointment?",
+        "reference": "10 minutes early",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Payments and insurance\nWe accept cash, UPI and all major cards. Cashless treatment is available for most major insurance providers; please carry your insurance card and a photo ID.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information related to appointment arrival times. It focuses on payment methods and insurance, which are not relevant to the question about how early to arrive for an appointment."
+      },
+      {
+        "n": "P12",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_plus_1mb/golden/needle-5",
+        "question": "What is the name of the clinic's therapy dog?",
+        "reference": "Biscuit",
+        "passage": "[Source: handbook.txt]\nSunrise Family Clinic - Operations Handbook\nmade 3 hours before the slot are free of charge.\n\nThe Pathology department in the West Block is open Monday to Saturday from 7:00 AM to 3:00 PM. A physiotherapy session costs 313 rupees and the result is shared within 4 hours. Patients should book at least a day in advance. Reference note 63062: appointments are confirmed by SMS, and cancellations made 4 hours before the slot are free of charge.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the clinic's therapy dog or its name. Therefore, it was not useful in arriving at the given answer."
+      },
+      {
+        "n": "P13",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_plus_1mb/golden/faq-10",
+        "question": "Until when can I cancel without paying anything?",
+        "reference": "Up to 2 hours before the appointment",
+        "passage": "[Source: handbook.txt]\nSunrise Family Clinic - Operations Handbook\nmade 1 hours before the slot are free of charge.\n\nThe Physiotherapy department in the Annexe is open alternate days from 7:00 AM to 6:00 PM. A eye examination costs 1016 rupees and the result is shared within 48 hours. Patients should avoid eating for six hours before the visit. Reference note 69095: appointments are confirmed by SMS, and cancellations made 9 hours before the slot are free of charge.",
+        "judge": 0,
+        "judge_reason": "The context provides specific information about cancellation policies, stating that cancellations made 9 hours before the slot are free of charge. However, the answer states 'Up to 2 hours before the appointment,' which does not align with the information in the context. Therefore, the context was not useful in arriving at the given answer."
+      },
+      {
+        "n": "P14",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-04",
+        "question": "When can I reach the emergency line on a Sunday?",
+        "reference": "Between 10:00 AM and 2:00 PM",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Lab tests\nBlood tests are done every morning between 8:00 AM and 11:00 AM and require 8 hours of fasting. Reports are ready by 5:00 PM the same day for routine tests and within 48 hours for special tests.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the emergency line or its availability on a Sunday. It only discusses lab tests and their timings, which are unrelated to the question asked."
+      },
+      {
+        "n": "P15",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-04",
+        "question": "When can I reach the emergency line on a Sunday?",
+        "reference": "Between 10:00 AM and 2:00 PM",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations are free up to 2 hours before the appointment; later cancellations are charged 100 rupees.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding the emergency line or its availability on a Sunday. Therefore, it was not useful in arriving at the given answer."
+      },
+      {
+        "n": "P16",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/golden/faq-10",
+        "question": "Until when can I cancel without paying anything?",
+        "reference": "Up to 2 hours before the appointment",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Location and parking\nThe clinic is on the second floor of Green Plaza, MG Road. Free parking is available in the basement for patients for up to 2 hours.",
+        "judge": 0,
+        "judge_reason": "The provided context does not contain any information regarding cancellation policies or timeframes for canceling appointments without payment. It only discusses the location and parking details of the clinic, which are unrelated to the question."
+      },
+      {
+        "n": "P17",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/held-out/h-01",
+        "question": "What's the fee to see a dermatologist?",
+        "reference": "800 rupees",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Consultation fees\nA general physician consultation costs 500 rupees. A specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees. A follow-up visit within 7 days of the first visit is free.",
+        "judge": 1,
+        "judge_reason": "The provided context clearly states the consultation fees for a specialist in dermatology, which directly supports the answer given."
+      },
+      {
+        "n": "P18",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_only/held-out/h-02",
+        "question": "If I come back five days after my first visit, do I have to pay again?",
+        "reference": "No, a follow-up within 7 days is free",
+        "passage": "[Source: clinic_faq.md]\nSunrise Family Clinic — FAQ (sample data for the demo) > Payments and insurance\nWe accept cash, UPI and all major cards. Cashless treatment is available for most major insurance providers; please carry your insurance card and a photo ID.",
+        "judge": 0,
+        "judge_reason": "The context provided does not address the specific question about payment for a follow-up visit after five days. It only mentions payment methods and insurance without clarifying the policy on follow-up visits."
+      },
+      {
+        "n": "P19",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_plus_1mb/golden/faq-18",
+        "question": "What should I carry if I want to use my insurance?",
+        "reference": "The insurance card and a photo ID",
+        "passage": "[Source: handbook.txt]\nSunrise Family Clinic - Operations Handbook\nmade 2 hours before the slot are free of charge.\n\nThe Ophthalmology department in the South Wing is open weekdays from 10:00 AM to 4:00 PM. A ECG costs 1848 rupees and the result is shared within 48 hours. Patients should carry a photo ID and the insurance card. Reference note 95364: appointments are confirmed by SMS, and cancellations made 5 hours before the slot are free of charge.",
+        "judge": 1,
+        "judge_reason": "The context provides specific information about what patients should carry when visiting the clinic, including the requirement of a photo ID and an insurance card, which directly supports the answer given."
+      },
+      {
+        "n": "P20",
+        "reviewer": 0,
+        "agree": true,
+        "key": "faq_plus_1mb/held-out/h-01",
+        "question": "What's the fee to see a dermatologist?",
+        "reference": "800 rupees",
+        "passage": "[Source: handbook.txt]\nSunrise Family Clinic - Operations Handbook\nmade 6 hours before the slot are free of charge.\n\nThe Dermatology department in the Annexe is open Monday to Friday from 8:00 AM to 6:00 PM. A eye examination costs 1209 rupees and the result is shared within 4 hours. Patients should book at least a day in advance. Reference note 17992: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge.",
+        "judge": 0,
+        "judge_reason": "The context does not provide any information regarding the fee to see a dermatologist. It mentions an eye examination cost but does not mention dermatology fees, making it unhelpful for answering the question."
+      }
+    ]
+  },
+  "faithfulness": {
+    "agreed": 9,
+    "n": 10,
+    "judge_positive": 10,
+    "reviewer_positive": 9,
+    "items": [
+      {
+        "n": "F1",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/golden/faq-04",
+        "statement": "The emergency line is answered between 10 AM and 2 PM on Sundays.",
+        "judge": 1,
+        "judge_reason": "The context explicitly mentions that the emergency line is answered between 10:00 AM and 2:00 PM on Sundays, making this statement directly inferable."
+      },
+      {
+        "n": "F2",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_plus_1mb/held-out/h-08",
+        "statement": "Cash is accepted as a form of payment.",
+        "judge": 1,
+        "judge_reason": "The context clearly states that cash is accepted as a form of payment."
+      },
+      {
+        "n": "F3",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/held-out/h-01",
+        "statement": "The consultation fee for a dermatologist is 800 rupees.",
+        "judge": 1,
+        "judge_reason": "The context states that a specialist consultation, which includes dermatology, costs 800 rupees. Therefore, it can be inferred that the consultation fee for a dermatologist is indeed 800 rupees."
+      },
+      {
+        "n": "F4",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_plus_1mb/held-out/h-06",
+        "statement": "Individuals should arrive 10 minutes early for an appointment.",
+        "judge": 1,
+        "judge_reason": "The context explicitly states that patients should arrive 10 minutes early for appointments."
+      },
+      {
+        "n": "F5",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_plus_1mb/golden/faq-19",
+        "statement": "Free parking is available in the basement for patients.",
+        "judge": 1,
+        "judge_reason": "The context mentions that free parking is available in the basement for patients."
+      },
+      {
+        "n": "F6",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/held-out/h-04",
+        "statement": "A person can park a car in the basement for up to two hours.",
+        "judge": 1,
+        "judge_reason": "The context specifies that free parking is available in the basement for patients for up to 2 hours, which directly supports this statement."
+      },
+      {
+        "n": "F7",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_plus_1mb/golden/faq-21",
+        "statement": "Free parking is available for patients.",
+        "judge": 1,
+        "judge_reason": "The context mentions that free parking is available for patients, confirming this statement."
+      },
+      {
+        "n": "F8",
+        "reviewer": 0,
+        "agree": false,
+        "key": "faq_plus_1mb/held-out/h-10",
+        "statement": "Reports are ready on the same day as the blood tests.",
+        "judge": 1,
+        "judge_reason": "The context confirms that reports for routine tests are ready the same day, which supports this statement.",
+        "note": "borderline: 'reports are ready the same day' is true for routine tests only"
+      },
+      {
+        "n": "F9",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/held-out/h-12",
+        "statement": "An appointment can be booked by phone.",
+        "judge": 1,
+        "judge_reason": "The context explicitly states that appointments can be booked by phone."
+      },
+      {
+        "n": "F10",
+        "reviewer": 1,
+        "agree": true,
+        "key": "faq_only/golden/faq-01",
+        "statement": "The clinic opens at 9:00 AM on weekdays.",
+        "judge": 1,
+        "judge_reason": "The context explicitly states that the clinic is open Monday to Saturday, 9:00 AM to 7:00 PM, which includes weekdays."
+      }
+    ]
+  },
+  "targeted_check": {
+    "what": "every 'useful' verdict on a look-alike handbook passage, read after the full run (not blind, not random)",
+    "useful_verdicts_total": 85,
+    "checked": 19,
+    "wrong": 10,
+    "errors": [
+      {
+        "key": "faq_plus_1mb/golden/faq-02",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 1 hours before the slot are free of charge. The Pathology department in the South Wing is open Monday to Saturday from 8:00 AM to 5:00 PM. A dressing change costs 978 rupees and the result is shared within 2 hours. Patients should book at least a day in advance. Reference note 41573: appointments are confirmed by SMS, and cancellations made 2 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-03",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 8 hours before the slot are free of charge. The Gynaecology department in the West Block is open Monday, Wednesday and Friday from 8:00 AM to 7:00 PM. A follow-up visit costs 1659 rupees and the result is shared within 24 hours. Patients should bring a list of current medicines. Reference note 48609: appointments are confirmed by SMS, and cancellations made 7 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-06",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 10 hours before the slot are free of charge. The Dermatology department in the Main Building is open Monday, Wednesday and Friday from 8:00 AM to 3:00 PM. A dressing change costs 2475 rupees and the result is shared within 2 hours. Patients should bring a list of current medicines. Reference note 96827: appointments are confirmed by SMS, and cancellations made 3 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-14",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 10 hours before the slot are free of charge. The Pathology department in the Main Building is open Monday, Wednesday and Friday from 7:00 AM to 7:00 PM. A blood panel costs 1993 rupees and the result is shared within 6 hours. Patients should book at least a day in advance. Reference note 15593: appointments are confirmed by SMS, and cancellations made 10 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-14",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 12 hours before the slot are free of charge. The Pathology department in the Annexe is open Monday to Friday from 7:00 AM to 6:00 PM. A allergy test costs 2021 rupees and the result is shared within 2 hours. Patients should carry a photo ID and the insurance card. Reference note 77987: appointments are confirmed by SMS, and cancellations made 9 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-14",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 4 hours before the slot are free of charge. The Pathology department in the Annexe is open weekdays from 10:00 AM to 4:00 PM. A allergy test costs 1789 rupees and the result is shared within 4 hours. Patients should arrive fifteen minutes early with previous reports. Reference note 46416: appointments are confirmed by SMS, and cancellations made 7 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/held-out/h-04",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 2 hours before the slot are free of charge. The Gynaecology department in the West Block is open weekdays from 9:00 AM to 8:00 PM. A consultation costs 1642 rupees and the result is shared within 6 hours. Patients should avoid eating for six hours before the visit. Reference note 94350: appointments are confirmed by SMS, and cancellations made 5 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/held-out/h-10",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 10 hours before the slot are free of charge. The Pathology department in the North Wing is open alternate days from 8:00 AM to 5:00 PM. A blood panel costs 1597 rupees and the result is shared within 24 hours. Patients should wear loose, comfortable clothing. Reference note 66623: appointments are confirmed by SMS, and cancellations made 12 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/held-out/h-10",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 7 hours before the slot are free of charge. The Pathology department in the West Block is open weekdays from 10:00 AM to 7:00 PM. A blood panel costs 373 rupees and the result is shared within 2 hours. Patients should wear loose, comfortable clothing. Reference note 62568: appointments are confirmed by SMS, and cancellations made 7 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      },
+      {
+        "key": "faq_plus_1mb/held-out/h-10",
+        "passage": "[Source: handbook.txt] Sunrise Family Clinic - Operations Handbook made 1 hours before the slot are free of charge. The Ophthalmology department in the Annexe is open alternate days from 10:00 AM to 4:00 PM. A blood panel costs 1865 rupees and the result is shared within 24 hours. Patients should wear loose, comfortable clothing. Reference note 90298: appointments are confirmed by SMS, and cancellations made 12 hours before the slot are free of charge.",
+        "judge": 1,
+        "reviewer": 0
+      }
+    ],
+    "context_precision_if_corrected": {
+      "faq_only/golden": {
+        "judge": 0.9318,
+        "corrected": 0.9318,
+        "n": 22
+      },
+      "faq_only/held-out": {
+        "judge": 0.9583,
+        "corrected": 0.9583,
+        "n": 12
+      },
+      "faq_only/both": {
+        "judge": 0.9412,
+        "corrected": 0.9412,
+        "n": 34
+      },
+      "faq_plus_1mb/golden": {
+        "judge": 0.9051,
+        "corrected": 0.9407,
+        "n": 27
+      },
+      "faq_plus_1mb/held-out": {
+        "judge": 0.7111,
+        "corrected": 0.7292,
+        "n": 12
+      },
+      "faq_plus_1mb/both": {
+        "judge": 0.8454,
+        "corrected": 0.8756,
+        "n": 39
+      }
+    },
+    "faithfulness_unsupported_verdicts": [
+      {
+        "key": "faq_only/held-out/h-09",
+        "reviewer": "judge wrong: the passage gives 'second floor of Green Plaza, MG Road'"
+      },
+      {
+        "key": "faq_only/golden/faq-16",
+        "reviewer": "harsh: only the word 'gladly' is unsupported"
+      },
+      {
+        "key": "faq_plus_1mb/held-out/h-04",
+        "reviewer": "reasonable: 'while you are at the clinic' is not in the passage"
+      },
+      {
+        "key": "faq_plus_1mb/golden/faq-22",
+        "reviewer": "penalises a request for clarification, which is not a factual claim"
+      }
+    ]
+  }
+}

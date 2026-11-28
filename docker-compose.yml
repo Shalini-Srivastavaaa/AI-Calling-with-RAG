@@ -1,0 +1,53 @@
+# Starts the application:  docker compose up --build
+#   Dashboard  http://localhost:3000
+#   API docs   http://localhost:8000/docs
+# Secrets come from .env (copy .env.example). Recordings, documents and the database are
+# stored in ./recordings, ./knowledge_store and ./data on your machine.
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:////app/data/call_contact.db
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+    ports:
+      - "8000:8000"          # LiveKit webhooks (via a tunnel) and /docs
+    volumes:
+      - ./data:/app/data
+      - ./recordings:/app/recordings
+      - ./knowledge_store:/app/knowledge_store
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/stats')"]
+      interval: 10s
+      start_period: 30s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  agent:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    working_dir: /app
+    command: ["python", "agent/agent/agent.py", "start"]
+    env_file: .env
+    environment:
+      BACKEND_URL: http://backend:8000
+    volumes:
+      - ./recordings:/app/recordings
+      - ./knowledge_store:/app/knowledge_store
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend/call-dashboard
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

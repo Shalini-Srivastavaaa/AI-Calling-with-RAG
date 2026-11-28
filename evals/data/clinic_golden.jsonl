@@ -1,0 +1,32 @@
+{"id": "faq-01", "question": "What time does the clinic open on weekdays?", "reference": "9:00 AM", "evidence": "9:00 AM to 7:00 PM", "kind": "answerable", "lang": "en"}
+{"id": "faq-02", "question": "Is the clinic open on Sundays?", "reference": "No, it is closed on Sundays; only the emergency line is answered, 10 AM to 2 PM", "evidence": "Sundays and public holidays the clinic is closed", "kind": "answerable", "lang": "en"}
+{"id": "faq-03", "question": "Until what time are you open in the evening?", "reference": "7:00 PM", "evidence": "9:00 AM to 7:00 PM", "kind": "answerable", "lang": "en"}
+{"id": "faq-04", "question": "When can I reach the emergency line on a Sunday?", "reference": "Between 10:00 AM and 2:00 PM", "evidence": "emergency line is answered between 10:00 AM and 2:00 PM", "kind": "answerable", "lang": "en"}
+{"id": "faq-05", "question": "How much is a general physician consultation?", "reference": "500 rupees", "evidence": "general physician consultation costs 500 rupees", "kind": "answerable", "lang": "en"}
+{"id": "faq-06", "question": "What does it cost to see a skin specialist?", "reference": "800 rupees (specialist consultation, dermatology)", "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees", "kind": "answerable", "lang": "en"}
+{"id": "faq-07", "question": "Is a follow-up visit free?", "reference": "Yes, if it is within 7 days of the first visit", "evidence": "follow-up visit within 7 days of the first visit is free", "kind": "answerable", "lang": "en"}
+{"id": "faq-08", "question": "How do I book an appointment?", "reference": "By phone or at the front desk", "evidence": "booked by phone or at the front desk", "kind": "answerable", "lang": "en"}
+{"id": "faq-09", "question": "How early should I arrive for my appointment?", "reference": "10 minutes early", "evidence": "arrive 10 minutes early", "kind": "answerable", "lang": "en"}
+{"id": "faq-10", "question": "Until when can I cancel without paying anything?", "reference": "Up to 2 hours before the appointment", "evidence": "Cancellations are free up to 2 hours before", "kind": "answerable", "lang": "en"}
+{"id": "faq-11", "question": "What is the charge if I cancel late?", "reference": "100 rupees", "evidence": "later cancellations are charged 100 rupees", "kind": "answerable", "lang": "en"}
+{"id": "faq-12", "question": "When are blood tests done?", "reference": "Every morning between 8 AM and 11 AM", "evidence": "Blood tests are done every morning between 8:00 AM and 11:00 AM", "kind": "answerable", "lang": "en"}
+{"id": "faq-13", "question": "Do I need to fast before a blood test?", "reference": "Yes, 8 hours of fasting", "evidence": "require 8 hours of fasting", "kind": "answerable", "lang": "en"}
+{"id": "faq-14", "question": "When will my routine lab report be ready?", "reference": "By 5 PM the same day", "evidence": "ready by 5:00 PM the same day for routine tests", "kind": "answerable", "lang": "en"}
+{"id": "faq-15", "question": "How long do reports for special tests take?", "reference": "Within 48 hours", "evidence": "within 48 hours for special tests", "kind": "answerable", "lang": "en"}
+{"id": "faq-16", "question": "Do you accept UPI?", "reference": "Yes; cash, UPI and all major cards are accepted", "evidence": "cash, UPI and all major cards", "kind": "answerable", "lang": "en"}
+{"id": "faq-17", "question": "Is cashless insurance treatment available?", "reference": "Yes, for most major insurance providers", "evidence": "Cashless treatment is available for most major insurance providers", "kind": "answerable", "lang": "en"}
+{"id": "faq-18", "question": "What should I carry if I want to use my insurance?", "reference": "The insurance card and a photo ID", "evidence": "carry your insurance card and a photo ID", "kind": "answerable", "lang": "en"}
+{"id": "faq-19", "question": "Where is the clinic located?", "reference": "Second floor of Green Plaza, MG Road", "evidence": "second floor of Green Plaza, MG Road", "kind": "answerable", "lang": "en"}
+{"id": "faq-20", "question": "Is parking free?", "reference": "Yes, free basement parking for patients for up to 2 hours", "evidence": "Free parking is available in the basement for patients for up to 2 hours", "kind": "answerable", "lang": "en"}
+{"id": "faq-21", "question": "How long can I park for free?", "reference": "Up to 2 hours", "evidence": "Free parking is available in the basement for patients for up to 2 hours", "kind": "answerable", "lang": "en"}
+{"id": "faq-22", "question": "Which papers should I bring to my appointment?", "reference": "Any previous reports", "evidence": "bring any previous reports", "kind": "answerable", "lang": "en"}
+{"id": "hi-01", "question": "क्लिनिक रविवार को खुला रहता है क्या?", "reference": "नहीं, रविवार को क्लिनिक बंद रहता है", "evidence": "Sundays and public holidays the clinic is closed", "kind": "answerable", "lang": "hi"}
+{"id": "hi-02", "question": "जनरल फिजिशियन की फीस कितनी है?", "reference": "500 रुपये", "evidence": "general physician consultation costs 500 rupees", "kind": "answerable", "lang": "hi"}
+{"id": "hi-03", "question": "ब्लड टेस्ट से पहले कितने घंटे कुछ खाना नहीं चाहिए?", "reference": "8 घंटे", "evidence": "require 8 hours of fasting", "kind": "answerable", "lang": "hi"}
+{"id": "hi-04", "question": "Clinic mein parking free hai kya?", "reference": "Haan, basement mein 2 ghante tak free parking hai", "evidence": "Free parking is available in the basement for patients for up to 2 hours", "kind": "answerable", "lang": "hinglish"}
+{"id": "un-01", "question": "Do you offer dental implants?", "reference": null, "evidence": null, "kind": "unanswerable", "lang": "en"}
+{"id": "un-02", "question": "How much does an MRI scan cost?", "reference": null, "evidence": null, "kind": "unanswerable", "lang": "en"}
+{"id": "un-03", "question": "What is the clinic's phone number?", "reference": null, "evidence": null, "kind": "unanswerable", "lang": "en"}
+{"id": "un-04", "question": "Do you give COVID-19 vaccines?", "reference": null, "evidence": null, "kind": "unanswerable", "lang": "en"}
+{"id": "un-05", "question": "Which languages do your doctors speak?", "reference": null, "evidence": null, "kind": "unanswerable", "lang": "en"}
+{"id": "un-06", "question": "क्या आप घर पर आकर मरीज़ देखते हैं?", "reference": null, "evidence": null, "kind": "unanswerable", "lang": "hi"}

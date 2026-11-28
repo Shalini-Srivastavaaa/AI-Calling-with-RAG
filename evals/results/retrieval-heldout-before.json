@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "date": "2026-11-27T17:48:47",
+    "embedder": "local BAAI/bge-small-en-v1.5",
+    "smoke": false,
+    "corpus_mb": 1.0,
+    "chunk_sizes": [
+      400
+    ],
+    "languages": [
+      "en"
+    ],
+    "n_questions": 15,
+    "n_answerable": 12,
+    "k_answers": 3,
+    "python": "3.11.18",
+    "n_chunks": {
+      "400": 3000
+    },
+    "embedding_cache": {
+      "hits": 17,
+      "new_embeddings": 3007
+    },
+    "seconds": 34.0
+  },
+  "retrieval": {
+    "vector@400": {
+      "retriever": "vector",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 12,
+        "hit@1": 0.4166666666666667,
+        "hit@3": 0.4166666666666667,
+        "hit@5": 0.4166666666666667,
+        "mrr": 0.4166666666666667
+      },
+      "by_group": {
+        "faq": {
+          "n": 12,
+          "hit@1": 0.4166666666666667,
+          "hit@3": 0.4166666666666667,
+          "hit@5": 0.4166666666666667,
+          "mrr": 0.4166666666666667
+        }
+      },
+      "failures": [
+        {
+          "id": "h-01",
+          "question": "What's the fee to see a dermatologist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": null,
+          "top_chunk": "made 4 hours before the slot are free of charge.\n\nThe Dermatology department in the Main Building is open Monday to Friday from 9:00 AM to 3:00 PM. A consultation costs 1715 rupees and the result is s"
+        },
+        {
+          "id": "h-02",
+          "question": "If I come back five days after my first visit, do I have to pay again?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "visit within 7 days of the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations "
+        },
+        {
+          "id": "h-03",
+          "question": "I need to cancel thirty minutes before my slot. Will you charge me?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 12 hours before the slot are free of charge.\n\nThe Cardiology department in the Annexe is open alternate days from 8:00 AM to 6:00 PM. A blood panel costs 1713 rupees and the result is shared with"
+        },
+        {
+          "id": "h-04",
+          "question": "How many hours can I leave my car in the basement without paying?",
+          "evidence": "Free parking is available in the basement for patients for up to 2 hours",
+          "rank": null,
+          "top_chunk": "made 12 hours before the slot are free of charge.\n\nThe Dental Care department in the South Wing is open alternate days from 9:00 AM to 3:00 PM. A follow-up visit costs 1403 rupees and the result is sh"
+        },
+        {
+          "id": "h-06",
+          "question": "How long before my slot should I get there?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "made 12 hours before the slot are free of charge.\n\nThe Cardiology department in the Annexe is open alternate days from 8:00 AM to 6:00 PM. A blood panel costs 1713 rupees and the result is shared with"
+        },
+        {
+          "id": "h-11",
+          "question": "Can anyone be reached by phone on a public holiday?",
+          "evidence": "emergency line is answered between 10:00 AM and 2:00 PM",
+          "rank": null,
+          "top_chunk": "made 10 hours before the slot are free of charge.\n\nThe ENT department in the North Wing is open alternate days from 7:00 AM to 4:00 PM. A consultation costs 277 rupees and the result is shared within "
+        },
+        {
+          "id": "h-12",
+          "question": "How can I fix an appointment?",
+          "evidence": "booked by phone or at the front desk",
+          "rank": null,
+          "top_chunk": "made 1 hours before the slot are free of charge.\n\nThe Dental Care department in the Annexe is open Monday to Saturday from 7:00 AM to 6:00 PM. A consultation costs 1898 rupees and the result is shared"
+        }
+      ]
+    },
+    "bm25@400": {
+      "retriever": "bm25",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 12,
+        "hit@1": 0.5,
+        "hit@3": 0.6666666666666666,
+        "hit@5": 0.75,
+        "mrr": 0.6041666666666666
+      },
+      "by_group": {
+        "faq": {
+          "n": 12,
+          "hit@1": 0.5,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.75,
+          "mrr": 0.6041666666666666
+        }
+      },
+      "failures": [
+        {
+          "id": "h-01",
+          "question": "What's the fee to see a dermatologist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": null,
+          "top_chunk": "made 2 hours before the slot are free of charge.\n\nThe Radiology department in the Annexe is open Monday to Saturday from 9:00 AM to 4:00 PM. A consultation costs 867 rupees and the result is shared wi"
+        },
+        {
+          "id": "h-05",
+          "question": "What time do you shut on Saturdays?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": 4,
+          "top_chunk": "made 12 hours before the slot are free of charge.\n\nNOTICE: The clinic's therapy dog is a golden retriever named Biscuit, who visits the paediatrics ward on Wednesdays."
+        },
+        {
+          "id": "h-06",
+          "question": "How long before my slot should I get there?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "made 7 hours before the slot are free of charge.\n\nThe Pathology department in the Annexe is open weekdays from 8:00 AM to 8:00 PM. A vaccination costs 1970 rupees and the result is shared within 6 hou"
+        },
+        {
+          "id": "h-08",
+          "question": "Can I pay with a credit card?",
+          "evidence": "We accept cash, UPI and all major cards",
+          "rank": null,
+          "top_chunk": "visit within 7 days of the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations "
+        }
+      ]
+    },
+    "hybrid@400": {
+      "retriever": "hybrid",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 12,
+        "hit@1": 0.5,
+        "hit@3": 0.6666666666666666,
+        "hit@5": 0.75,
+        "mrr": 0.6
+      },
+      "by_group": {
+        "faq": {
+          "n": 12,
+          "hit@1": 0.5,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.75,
+          "mrr": 0.6
+        }
+      },
+      "failures": [
+        {
+          "id": "h-01",
+          "question": "What's the fee to see a dermatologist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": null,
+          "top_chunk": "made 2 hours before the slot are free of charge.\n\nThe Radiology department in the Annexe is open Monday to Saturday from 9:00 AM to 4:00 PM. A consultation costs 867 rupees and the result is shared wi"
+        },
+        {
+          "id": "h-02",
+          "question": "If I come back five days after my first visit, do I have to pay again?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "visit within 7 days of the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations "
+        },
+        {
+          "id": "h-06",
+          "question": "How long before my slot should I get there?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "made 7 hours before the slot are free of charge.\n\nThe Pathology department in the Annexe is open weekdays from 8:00 AM to 8:00 PM. A vaccination costs 1970 rupees and the result is shared within 6 hou"
+        },
+        {
+          "id": "h-11",
+          "question": "Can anyone be reached by phone on a public holiday?",
+          "evidence": "emergency line is answered between 10:00 AM and 2:00 PM",
+          "rank": 5,
+          "top_chunk": "visit within 7 days of the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports. Cancellations "
+        }
+      ]
+    }
+  },
+  "answers": null,
+  "ragas": null
+}

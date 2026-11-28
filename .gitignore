@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data at the repository root (evals/data/ is part of the repository)
+/recordings/
+/data/
+/knowledge_store/
+/models/
+*.db
+
+# Call audio and packet captures can contain personal data
+*.wav
+*.pcap
+
+# Generated test documents and evaluation output
+sample_docs/large_*
+evals/.cache/
+evals/results/REPORT.md
+evals/results/latest-smoke.json
+evals/results/ragas-smoke*
+evals/results/*-trace.jsonl
+evals/results/voice-latency-*.json
+
+# Dependencies and build output
+node_modules/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system files
+.DS_Store

@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "date": "2026-11-27T18:02:29",
+    "embedder": "local BAAI/bge-small-en-v1.5",
+    "smoke": false,
+    "corpus_mb": 1.0,
+    "chunk_sizes": [
+      400
+    ],
+    "languages": [
+      "en"
+    ],
+    "n_questions": 32,
+    "n_answerable": 27,
+    "k_answers": 5,
+    "python": "3.11.18",
+    "n_chunks": {
+      "400": 3001
+    },
+    "embedding_cache": {
+      "hits": 3055,
+      "new_embeddings": 0
+    },
+    "seconds": 2.0
+  },
+  "retrieval": {
+    "vector@400": {
+      "retriever": "vector",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.7777777777777778,
+        "hit@3": 0.8518518518518519,
+        "hit@5": 0.9259259259259259,
+        "mrr": 0.8296296296296296
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.7272727272727273,
+          "hit@3": 0.8181818181818182,
+          "hit@5": 0.9090909090909091,
+          "mrr": 0.7909090909090909
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 1 hours before the slot are free of charge.\n\nThe Gynaecology department in the South Wing is open alternate days from 8:00 AM to 4:00 PM. A follow-up v"
+        },
+        {
+          "id": "faq-10",
+          "question": "Until when can I cancel without paying anything?",
+          "evidence": "Cancellations are free up to 2 hours before",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 11 hours before the slot are free of charge.\n\nThe Physiotherapy department in the Annexe is open alternate days from 10:00 AM to 8:00 PM. A blood panel"
+        },
+        {
+          "id": "faq-21",
+          "question": "How long can I park for free?",
+          "evidence": "Free parking is available in the basement for patients for up to 2 hours",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 3 hours before the slot are free of charge.\n\nThe Cardiology department in the South Wing is open alternate days from 10:00 AM to 6:00 PM. A hearing tes"
+        },
+        {
+          "id": "faq-22",
+          "question": "Which papers should I bring to my appointment?",
+          "evidence": "bring any previous reports",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 6 hours before the slot are free of charge.\n\nThe Pathology department in the South Wing is open Monday, Wednesday and Friday from 9:00 AM to 6:00 PM. A"
+        }
+      ]
+    },
+    "bm25@400": {
+      "retriever": "bm25",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8148148148148148,
+        "hit@3": 0.8888888888888888,
+        "hit@5": 0.8888888888888888,
+        "mrr": 0.8518518518518519
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.7727272727272727,
+          "hit@3": 0.8636363636363636,
+          "hit@5": 0.8636363636363636,
+          "mrr": 0.8181818181818182
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-01",
+          "question": "What time does the clinic open on weekdays?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 4 hours before the slot are free of charge.\n\nNOTICE: The clinic's therapy dog is a golden retriever named Biscuit, who visits the paediatrics ward on W"
+        },
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 2 hours before the slot are free of charge.\n\nThe Nutrition department in the Annexe is open weekdays from 10:00 AM to 4:00 PM. A consultation costs 115"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 9 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open weekdays from 9:00 AM to 6:00 PM. A ECG costs 1189 rupe"
+        }
+      ]
+    },
+    "hybrid@400": {
+      "retriever": "hybrid",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8888888888888888,
+        "hit@3": 0.8888888888888888,
+        "hit@5": 1.0,
+        "mrr": 0.9129629629629629
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8636363636363636,
+          "hit@3": 0.8636363636363636,
+          "hit@5": 1.0,
+          "mrr": 0.8931818181818181
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": 4,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 9 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open weekdays from 7:00 AM to 7:00 PM. A ECG costs 1930 rupe"
+        },
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 12 hours before the slot are free of charge.\n\nThe Gynaecology department in the Main Building is open alternate days from 9:00 AM to 8:00 PM. A follow-"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": 5,
+          "top_chunk": "Sunrise Family Clinic - Operations Handbook\nmade 11 hours before the slot are free of charge.\n\nThe ENT department in the Annexe is open alternate days from 10:00 AM to 3:00 PM. A X-ray costs 1442 rupe"
+        }
+      ]
+    }
+  },
+  "answers": null,
+  "ragas": null
+}

@@ -1,0 +1,21 @@
+# Send Docker only the folders that the images copy from.
+*
+!backend
+!agent
+!rag
+!sample_docs
+!evals
+
+# Local files inside those folders
+**/.env
+**/.env.*
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+**/*.db
+**/*.wav
+**/*.pcap
+**/node_modules
+**/.venv
+**/venv
+evals/.cache

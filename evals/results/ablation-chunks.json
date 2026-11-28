@@ -1,0 +1,652 @@
+{
+  "meta": {
+    "date": "2026-11-27T17:05:42",
+    "embedder": "local BAAI/bge-small-en-v1.5",
+    "smoke": false,
+    "corpus_mb": 1.0,
+    "chunk_sizes": [
+      200,
+      400,
+      1200
+    ],
+    "languages": [
+      "en"
+    ],
+    "n_questions": 32,
+    "n_answerable": 27,
+    "k_answers": 3,
+    "python": "3.11.18",
+    "n_chunks": {
+      "200": 5996,
+      "400": 3001,
+      "1200": 1211
+    },
+    "embedding_cache": {
+      "hits": 10370,
+      "new_embeddings": 0
+    },
+    "seconds": 1.9
+  },
+  "retrieval": {
+    "vector@200": {
+      "retriever": "vector",
+      "chunk_size": 200,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8888888888888888,
+        "hit@3": 0.9259259259259259,
+        "hit@5": 0.9259259259259259,
+        "mrr": 0.9074074074074074
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8636363636363636,
+          "hit@3": 0.9090909090909091,
+          "hit@5": 0.9090909090909091,
+          "mrr": 0.8863636363636364
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-10",
+          "question": "Until when can I cancel without paying anything?",
+          "evidence": "Cancellations are free up to 2 hours before",
+          "rank": null,
+          "top_chunk": "least a day in advance.\n\nReference note 60298: appointments are confirmed by SMS, and cancellations made 5 hours before the slot are free of charge."
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "least a day in advance.\n\nReference note 15393: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge."
+        }
+      ]
+    },
+    "bm25@200": {
+      "retriever": "bm25",
+      "chunk_size": 200,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.6666666666666666,
+        "hit@3": 0.6666666666666666,
+        "hit@5": 0.7407407407407407,
+        "mrr": 0.6814814814814815
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.5909090909090909,
+          "hit@3": 0.5909090909090909,
+          "hit@5": 0.6818181818181818,
+          "mrr": 0.609090909090909
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": null,
+          "top_chunk": "of the month in Room 14.\n\nThe Paediatrics department in the West Block is open weekdays from 9:00 AM to 3:00 PM. A hearing test costs 2261 rupees and the result is shared within 24 hours."
+        },
+        {
+          "id": "faq-08",
+          "question": "How do I book an appointment?",
+          "evidence": "booked by phone or at the front desk",
+          "rank": null,
+          "top_chunk": "any previous reports.\n\nCancellations are free up to 2 hours before the appointment; later cancellations are charged 100 rupees."
+        },
+        {
+          "id": "faq-09",
+          "question": "How early should I arrive for my appointment?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "any previous reports.\n\nCancellations are free up to 2 hours before the appointment; later cancellations are charged 100 rupees."
+        },
+        {
+          "id": "faq-10",
+          "question": "Until when can I cancel without paying anything?",
+          "evidence": "Cancellations are free up to 2 hours before",
+          "rank": null,
+          "top_chunk": "the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports."
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "data for the demo)\n\n## Opening hours\nThe clinic is open Monday to Saturday, 9:00 AM to 7:00 PM. On Sundays and public holidays the clinic is closed, but the emergency line is answered between 10:00 AM"
+        },
+        {
+          "id": "faq-13",
+          "question": "Do I need to fast before a blood test?",
+          "evidence": "require 8 hours of fasting",
+          "rank": null,
+          "top_chunk": "works from 8 PM to 6 AM.\n\nThe Neurology department in the Main Building is open Monday to Saturday from 9:00 AM to 4:00 PM. A blood panel costs 1468 rupees and the result is shared within 48 hours."
+        },
+        {
+          "id": "faq-19",
+          "question": "Where is the clinic located?",
+          "evidence": "second floor of Green Plaza, MG Road",
+          "rank": 5,
+          "top_chunk": "data for the demo)\n\n## Opening hours\nThe clinic is open Monday to Saturday, 9:00 AM to 7:00 PM. On Sundays and public holidays the clinic is closed, but the emergency line is answered between 10:00 AM"
+        },
+        {
+          "id": "faq-21",
+          "question": "How long can I park for free?",
+          "evidence": "Free parking is available in the basement for patients for up to 2 hours",
+          "rank": 5,
+          "top_chunk": "the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports."
+        },
+        {
+          "id": "faq-22",
+          "question": "Which papers should I bring to my appointment?",
+          "evidence": "bring any previous reports",
+          "rank": null,
+          "top_chunk": "any previous reports.\n\nCancellations are free up to 2 hours before the appointment; later cancellations are charged 100 rupees."
+        }
+      ]
+    },
+    "hybrid@200": {
+      "retriever": "hybrid",
+      "chunk_size": 200,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.7037037037037037,
+        "hit@3": 0.8148148148148148,
+        "hit@5": 0.8518518518518519,
+        "mrr": 0.7685185185185185
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.6363636363636364,
+          "hit@3": 0.7727272727272727,
+          "hit@5": 0.8181818181818182,
+          "mrr": 0.7159090909090909
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": 4,
+          "top_chunk": "slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open weekdays from 7:00 AM to 7:00 PM. A ECG costs 1930 rupees and the result is shared within 6 hours. Patients should book at "
+        },
+        {
+          "id": "faq-08",
+          "question": "How do I book an appointment?",
+          "evidence": "booked by phone or at the front desk",
+          "rank": null,
+          "top_chunk": "shared within 24 hours.\n\nPatients should book at least a day in advance. Reference note 32810: appointments are confirmed by SMS, and cancellations made 10 hours before the slot are free of charge."
+        },
+        {
+          "id": "faq-09",
+          "question": "How early should I arrive for my appointment?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "shared within 6 hours.\n\nPatients should arrive fifteen minutes early with previous reports. Reference note 74789: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are "
+        },
+        {
+          "id": "faq-10",
+          "question": "Until when can I cancel without paying anything?",
+          "evidence": "Cancellations are free up to 2 hours before",
+          "rank": null,
+          "top_chunk": "the first visit is free.\n\n## Appointments\nAppointments can be booked by phone or at the front desk. Please arrive 10 minutes early and bring any previous reports."
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "data for the demo)\n\n## Opening hours\nThe clinic is open Monday to Saturday, 9:00 AM to 7:00 PM. On Sundays and public holidays the clinic is closed, but the emergency line is answered between 10:00 AM"
+        }
+      ]
+    },
+    "vector@400": {
+      "retriever": "vector",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8518518518518519,
+        "hit@3": 0.8518518518518519,
+        "hit@5": 0.8518518518518519,
+        "mrr": 0.8518518518518519
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8181818181818182,
+          "hit@3": 0.8181818181818182,
+          "hit@5": 0.8181818181818182,
+          "mrr": 0.8181818181818182
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "made 3 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Main Building is open Monday to Saturday from 10:00 AM to 8:00 PM. A follow-up visit costs 383 rupees and the resu"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 1 hours before the slot are free of charge.\n\nThe ENT department in the Annexe is open Monday, Wednesday and Friday from 8:00 AM to 4:00 PM. A ECG costs 1736 rupees and the result is shared within"
+        },
+        {
+          "id": "faq-18",
+          "question": "What should I carry if I want to use my insurance?",
+          "evidence": "carry your insurance card and a photo ID",
+          "rank": null,
+          "top_chunk": "made 9 hours before the slot are free of charge.\n\nThe Cardiology department in the Annexe is open Tuesday to Saturday from 9:00 AM to 6:00 PM. A vaccination costs 1275 rupees and the result is shared "
+        },
+        {
+          "id": "faq-22",
+          "question": "Which papers should I bring to my appointment?",
+          "evidence": "bring any previous reports",
+          "rank": null,
+          "top_chunk": "made 10 hours before the slot are free of charge.\n\nThe Pulmonology department in the Annexe is open Monday, Wednesday and Friday from 10:00 AM to 6:00 PM. A consultation costs 1936 rupees and the resu"
+        }
+      ]
+    },
+    "bm25@400": {
+      "retriever": "bm25",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8148148148148148,
+        "hit@3": 0.8888888888888888,
+        "hit@5": 0.9259259259259259,
+        "mrr": 0.8611111111111112
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.7727272727272727,
+          "hit@3": 0.8636363636363636,
+          "hit@5": 0.9090909090909091,
+          "mrr": 0.8295454545454546
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": null,
+          "top_chunk": "made 2 hours before the slot are free of charge.\n\nThe Nutrition department in the Annexe is open weekdays from 10:00 AM to 4:00 PM. A consultation costs 1152 rupees and the result is shared within 6 h"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 9 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open weekdays from 9:00 AM to 6:00 PM. A ECG costs 1189 rupees and the result is shared within 6 hours. "
+        },
+        {
+          "id": "faq-19",
+          "question": "Where is the clinic located?",
+          "evidence": "second floor of Green Plaza, MG Road",
+          "rank": 4,
+          "top_chunk": "# Sunrise Family Clinic — FAQ (sample data for the demo)\n\n## Opening hours\nThe clinic is open Monday to Saturday, 9:00 AM to 7:00 PM. On Sundays and public holidays the clinic is closed, but the emerg"
+        }
+      ]
+    },
+    "hybrid@400": {
+      "retriever": "hybrid",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8518518518518519,
+        "hit@3": 0.8888888888888888,
+        "hit@5": 0.9259259259259259,
+        "mrr": 0.8796296296296297
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8181818181818182,
+          "hit@3": 0.8636363636363636,
+          "hit@5": 0.9090909090909091,
+          "mrr": 0.8522727272727273
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": 4,
+          "top_chunk": "made 9 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open weekdays from 7:00 AM to 7:00 PM. A ECG costs 1930 rupees and the result is shared within 6 hours. "
+        },
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "made 11 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Main Building is open Monday, Wednesday and Friday from 7:00 AM to 5:00 PM. A follow-up visit costs 1674 rupees a"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 11 hours before the slot are free of charge.\n\nThe ENT department in the Annexe is open alternate days from 10:00 AM to 3:00 PM. A X-ray costs 1442 rupees and the result is shared within 24 hours."
+        }
+      ]
+    },
+    "vector@1200": {
+      "retriever": "vector",
+      "chunk_size": 1200,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.4444444444444444,
+        "hit@3": 0.48148148148148145,
+        "hit@5": 0.5185185185185185,
+        "mrr": 0.4641975308641975
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.36363636363636365,
+          "hit@3": 0.36363636363636365,
+          "hit@5": 0.4090909090909091,
+          "mrr": 0.3727272727272727
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 0.8,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 0.8666666666666668
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": null,
+          "top_chunk": "hours before the visit. Reference note 52962: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge.\n\nThe Ophthalmology department in the South Wing is o"
+        },
+        {
+          "id": "faq-04",
+          "question": "When can I reach the emergency line on a Sunday?",
+          "evidence": "emergency line is answered between 10:00 AM and 2:00 PM",
+          "rank": null,
+          "top_chunk": "and the insurance card. Reference note 56160: appointments are confirmed by SMS, and cancellations made 3 hours before the slot are free of charge.\n\nThe Paediatrics department in the South Wing is ope"
+        },
+        {
+          "id": "faq-05",
+          "question": "How much is a general physician consultation?",
+          "evidence": "general physician consultation costs 500 rupees",
+          "rank": null,
+          "top_chunk": "of current medicines. Reference note 82913: appointments are confirmed by SMS, and cancellations made 12 hours before the slot are free of charge.\n\nThe Paediatrics department in the Main Building is o"
+        },
+        {
+          "id": "faq-06",
+          "question": "What does it cost to see a skin specialist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": null,
+          "top_chunk": "comfortable clothing. Reference note 76069: appointments are confirmed by SMS, and cancellations made 5 hours before the slot are free of charge.\n\nThe Dermatology department in the South Wing is open "
+        },
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "with previous reports. Reference note 98004: appointments are confirmed by SMS, and cancellations made 10 hours before the slot are free of charge.\n\nThe Cardiology department in the Main Building is o"
+        },
+        {
+          "id": "faq-08",
+          "question": "How do I book an appointment?",
+          "evidence": "booked by phone or at the front desk",
+          "rank": null,
+          "top_chunk": "hours before the visit. Reference note 62342: appointments are confirmed by SMS, and cancellations made 4 hours before the slot are free of charge.\n\nThe ENT department in the East Block is open Monday"
+        },
+        {
+          "id": "faq-09",
+          "question": "How early should I arrive for my appointment?",
+          "evidence": "arrive 10 minutes early",
+          "rank": null,
+          "top_chunk": "hours before the visit. Reference note 59516: appointments are confirmed by SMS, and cancellations made 3 hours before the slot are free of charge.\n\nThe Dental Care department in the Main Building is "
+        },
+        {
+          "id": "faq-10",
+          "question": "Until when can I cancel without paying anything?",
+          "evidence": "Cancellations are free up to 2 hours before",
+          "rank": null,
+          "top_chunk": "and the insurance card. Reference note 57359: appointments are confirmed by SMS, and cancellations made 7 hours before the slot are free of charge.\n\nThe ENT department in the North Wing is open Monday"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "with previous reports. Reference note 28275: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge.\n\nThe ENT department in the West Block is open Tuesday"
+        },
+        {
+          "id": "faq-12",
+          "question": "When are blood tests done?",
+          "evidence": "Blood tests are done every morning between 8:00 AM and 11:00 AM",
+          "rank": null,
+          "top_chunk": "least a day in advance. Reference note 53583: appointments are confirmed by SMS, and cancellations made 3 hours before the slot are free of charge.\n\nThe Cardiology department in the Main Building is o"
+        },
+        {
+          "id": "faq-13",
+          "question": "Do I need to fast before a blood test?",
+          "evidence": "require 8 hours of fasting",
+          "rank": null,
+          "top_chunk": "least a day in advance. Reference note 61413: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge.\n\nThe Nutrition department in the West Block is open "
+        },
+        {
+          "id": "faq-14",
+          "question": "When will my routine lab report be ready?",
+          "evidence": "ready by 5:00 PM the same day for routine tests",
+          "rank": 5,
+          "top_chunk": "with previous reports. Reference note 27047: appointments are confirmed by SMS, and cancellations made 4 hours before the slot are free of charge.\n\nThe Pathology department in the Annexe is open weekd"
+        },
+        {
+          "id": "faq-15",
+          "question": "How long do reports for special tests take?",
+          "evidence": "within 48 hours for special tests",
+          "rank": null,
+          "top_chunk": "with previous reports. Reference note 27047: appointments are confirmed by SMS, and cancellations made 4 hours before the slot are free of charge.\n\nThe Pathology department in the Annexe is open weekd"
+        },
+        {
+          "id": "faq-22",
+          "question": "Which papers should I bring to my appointment?",
+          "evidence": "bring any previous reports",
+          "rank": null,
+          "top_chunk": "of current medicines. Reference note 63234: appointments are confirmed by SMS, and cancellations made 7 hours before the slot are free of charge.\n\nThe Paediatrics department in the Annexe is open Mond"
+        }
+      ]
+    },
+    "bm25@1200": {
+      "retriever": "bm25",
+      "chunk_size": 1200,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.7407407407407407,
+        "hit@3": 0.8888888888888888,
+        "hit@5": 0.8888888888888888,
+        "mrr": 0.8148148148148148
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.6818181818181818,
+          "hit@3": 0.8636363636363636,
+          "hit@5": 0.8636363636363636,
+          "mrr": 0.7727272727272727
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "least a day in advance. Reference note 36765: appointments are confirmed by SMS, and cancellations made 8 hours before the slot are free of charge.\n\nThe Gynaecology department in the North Wing is ope"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "and the insurance card. Reference note 59840: appointments are confirmed by SMS, and cancellations made 10 hours before the slot are free of charge.\n\nThe Dermatology department in the North Wing is op"
+        },
+        {
+          "id": "faq-13",
+          "question": "Do I need to fast before a blood test?",
+          "evidence": "require 8 hours of fasting",
+          "rank": null,
+          "top_chunk": "comfortable clothing. Reference note 46553: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge.\n\nThe Nutrition department in the Main Building is open"
+        }
+      ]
+    },
+    "hybrid@1200": {
+      "retriever": "hybrid",
+      "chunk_size": 1200,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.5555555555555556,
+        "hit@3": 0.7037037037037037,
+        "hit@5": 0.8148148148148148,
+        "mrr": 0.6432098765432099
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.45454545454545453,
+          "hit@3": 0.6363636363636364,
+          "hit@5": 0.7727272727272727,
+          "mrr": 0.5621212121212121
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-06",
+          "question": "What does it cost to see a skin specialist?",
+          "evidence": "specialist consultation (dermatology, paediatrics, orthopaedics) costs 800 rupees",
+          "rank": null,
+          "top_chunk": "least a day in advance. Reference note 62915: appointments are confirmed by SMS, and cancellations made 1 hours before the slot are free of charge.\n\nThe Dermatology department in the South Wing is ope"
+        },
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "least a day in advance. Reference note 36765: appointments are confirmed by SMS, and cancellations made 8 hours before the slot are free of charge.\n\nThe Gynaecology department in the North Wing is ope"
+        },
+        {
+          "id": "faq-08",
+          "question": "How do I book an appointment?",
+          "evidence": "booked by phone or at the front desk",
+          "rank": 4,
+          "top_chunk": "comfortable clothing. Reference note 35710: appointments are confirmed by SMS, and cancellations made 8 hours before the slot are free of charge.\n\nThe Gynaecology department in the Main Building is op"
+        },
+        {
+          "id": "faq-09",
+          "question": "How early should I arrive for my appointment?",
+          "evidence": "arrive 10 minutes early",
+          "rank": 5,
+          "top_chunk": "hours before the visit. Reference note 74261: appointments are confirmed by SMS, and cancellations made 6 hours before the slot are free of charge.\n\nThe Dental Care department in the Annexe is open Mo"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "and the insurance card. Reference note 59840: appointments are confirmed by SMS, and cancellations made 10 hours before the slot are free of charge.\n\nThe Dermatology department in the North Wing is op"
+        },
+        {
+          "id": "faq-12",
+          "question": "When are blood tests done?",
+          "evidence": "Blood tests are done every morning between 8:00 AM and 11:00 AM",
+          "rank": null,
+          "top_chunk": "with previous reports. Reference note 84545: appointments are confirmed by SMS, and cancellations made 8 hours before the slot are free of charge.\n\nThe Cardiology department in the West Block is open "
+        },
+        {
+          "id": "faq-13",
+          "question": "Do I need to fast before a blood test?",
+          "evidence": "require 8 hours of fasting",
+          "rank": null,
+          "top_chunk": "comfortable clothing. Reference note 33056: appointments are confirmed by SMS, and cancellations made 12 hours before the slot are free of charge.\n\nThe Pathology department in the East Block is open M"
+        },
+        {
+          "id": "faq-15",
+          "question": "How long do reports for special tests take?",
+          "evidence": "within 48 hours for special tests",
+          "rank": 4,
+          "top_chunk": "with previous reports. Reference note 38668: appointments are confirmed by SMS, and cancellations made 9 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open a"
+        }
+      ]
+    }
+  },
+  "answers": null,
+  "ragas": null
+}

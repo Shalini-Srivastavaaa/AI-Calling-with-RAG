@@ -1,0 +1,154 @@
+{
+  "generated": "2026-11-24T12:35:50",
+  "machine": {
+    "cpu": "unknown",
+    "cores_logical": 10,
+    "cores_physical": "unknown",
+    "ram_gb": 7.7,
+    "os": "Linux-7.0.14-linuxkit-aarch64-with-glibc2.41",
+    "python": "3.11.18",
+    "onnxruntime": "1.32.0",
+    "onnxruntime_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "fastembed": "0.9.1",
+    "numpy": "2.4.6",
+    "load_average_at_start": [
+      4.69,
+      3.87,
+      2.06
+    ],
+    "OMP_NUM_THREADS": "not set",
+    "in_container": true
+  },
+  "args": {
+    "queries": 300,
+    "warmup": 20,
+    "per_call": 50,
+    "think_ms": 3000,
+    "seed": 42,
+    "concurrency": [
+      1,
+      20,
+      50
+    ],
+    "corpus_mb": [
+      1.0
+    ],
+    "embedding": "local BAAI/bge-small-en-v1.5",
+    "search_mode": "hybrid"
+  },
+  "fewer_queries_than_minimum": false,
+  "run_label": "realistic (3 s think time)",
+  "note": "Run inside the agent image (Python 3.11) on Docker Desktop's Linux VM on an Apple M5 Mac: the VM was given 10 CPUs and 7.7 GiB RAM. The backend, agent (4 idle worker processes) and frontend containers were running but idle.",
+  "model_load": {
+    "provider": "local",
+    "model": "BAAI/bge-small-en-v1.5",
+    "model_dir": "/app/models",
+    "files_already_on_disk": true,
+    "model_variant_loaded": "Qdrant/bge-small-en-v1.5-onnx-Q (model_optimized.onnx)",
+    "session_providers_used": [
+      "CPUExecutionProvider"
+    ],
+    "first_load_ms": 224.9,
+    "first_load_includes_download": false,
+    "reload_from_disk_ms": 57.5,
+    "first_query_after_load_ms": 3.6
+  },
+  "corpora": [
+    {
+      "corpus_mb": 1.0,
+      "chunks": 1211,
+      "distinct_questions": 32,
+      "queries": 300,
+      "warmup_queries": 20,
+      "indexing": {
+        "seconds": 33.95,
+        "chunks_per_s": 35.7
+      },
+      "reader_open_and_keyword_index_ms": 59.0,
+      "components": {
+        "query_embedding": {
+          "n": 300,
+          "mean": 17.8,
+          "p50": 17.2,
+          "p95": 29.0,
+          "p99": 35.9,
+          "max": 89.6
+        },
+        "keyword_search": {
+          "n": 300,
+          "mean": 1.9,
+          "p50": 1.1,
+          "p95": 5.1,
+          "p99": 6.0,
+          "max": 9.8
+        },
+        "vector_search": {
+          "n": 300,
+          "mean": 4.2,
+          "p50": 4.3,
+          "p95": 6.0,
+          "p99": 9.1,
+          "max": 11.6
+        },
+        "full_search": {
+          "n": 300,
+          "mean": 24.8,
+          "p50": 24.1,
+          "p95": 37.1,
+          "p99": 47.3,
+          "max": 60.1
+        }
+      },
+      "concurrency": [
+        {
+          "calls": 1,
+          "queries": 50,
+          "wall_s": 148.695,
+          "throughput_qps": 0.3,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 50,
+            "mean": 24.1,
+            "p50": 23.7,
+            "p95": 32.0,
+            "p99": 39.0,
+            "max": 42.8
+          }
+        },
+        {
+          "calls": 20,
+          "queries": 1000,
+          "wall_s": 161.781,
+          "throughput_qps": 6.2,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 1000,
+            "mean": 23.7,
+            "p50": 21.7,
+            "p95": 41.4,
+            "p99": 55.5,
+            "max": 94.9
+          }
+        },
+        {
+          "calls": 50,
+          "queries": 2500,
+          "wall_s": 163.172,
+          "throughput_qps": 15.3,
+          "executor_threads": 14,
+          "latency_ms": {
+            "n": 2500,
+            "mean": 25.6,
+            "p50": 24.2,
+            "p95": 46.9,
+            "p99": 59.9,
+            "max": 113.2
+          }
+        }
+      ]
+    }
+  ]
+}

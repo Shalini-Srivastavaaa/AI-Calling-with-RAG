@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "date": "2026-11-27T17:48:44",
+    "embedder": "local BAAI/bge-small-en-v1.5",
+    "smoke": false,
+    "corpus_mb": 1.0,
+    "chunk_sizes": [
+      400
+    ],
+    "languages": [
+      "en"
+    ],
+    "n_questions": 32,
+    "n_answerable": 27,
+    "k_answers": 3,
+    "python": "3.11.18",
+    "n_chunks": {
+      "400": 3000
+    },
+    "embedding_cache": {
+      "hits": 3053,
+      "new_embeddings": 1
+    },
+    "seconds": 1.8
+  },
+  "retrieval": {
+    "vector@400": {
+      "retriever": "vector",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8518518518518519,
+        "hit@3": 0.8518518518518519,
+        "hit@5": 0.8518518518518519,
+        "mrr": 0.8518518518518519
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8181818181818182,
+          "hit@3": 0.8181818181818182,
+          "hit@5": 0.8181818181818182,
+          "mrr": 0.8181818181818182
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "made 3 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Main Building is open Monday to Saturday from 10:00 AM to 8:00 PM. A follow-up visit costs 383 rupees and the resu"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 1 hours before the slot are free of charge.\n\nThe ENT department in the Annexe is open Monday, Wednesday and Friday from 8:00 AM to 4:00 PM. A ECG costs 1736 rupees and the result is shared within"
+        },
+        {
+          "id": "faq-18",
+          "question": "What should I carry if I want to use my insurance?",
+          "evidence": "carry your insurance card and a photo ID",
+          "rank": null,
+          "top_chunk": "made 9 hours before the slot are free of charge.\n\nThe Cardiology department in the Annexe is open Tuesday to Saturday from 9:00 AM to 6:00 PM. A vaccination costs 1275 rupees and the result is shared "
+        },
+        {
+          "id": "faq-22",
+          "question": "Which papers should I bring to my appointment?",
+          "evidence": "bring any previous reports",
+          "rank": null,
+          "top_chunk": "made 10 hours before the slot are free of charge.\n\nThe Pulmonology department in the Annexe is open Monday, Wednesday and Friday from 10:00 AM to 6:00 PM. A consultation costs 1936 rupees and the resu"
+        }
+      ]
+    },
+    "bm25@400": {
+      "retriever": "bm25",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8518518518518519,
+        "hit@3": 0.9259259259259259,
+        "hit@5": 0.9259259259259259,
+        "mrr": 0.882716049382716
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8181818181818182,
+          "hit@3": 0.9090909090909091,
+          "hit@5": 0.9090909090909091,
+          "mrr": 0.856060606060606
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-03",
+          "question": "Until what time are you open in the evening?",
+          "evidence": "9:00 AM to 7:00 PM",
+          "rank": null,
+          "top_chunk": "made 2 hours before the slot are free of charge.\n\nThe Nutrition department in the Annexe is open weekdays from 10:00 AM to 4:00 PM. A consultation costs 1152 rupees and the result is shared within 6 h"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 9 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Annexe is open weekdays from 9:00 AM to 6:00 PM. A ECG costs 1189 rupees and the result is shared within 6 hours. "
+        }
+      ]
+    },
+    "hybrid@400": {
+      "retriever": "hybrid",
+      "chunk_size": 400,
+      "metrics": {
+        "n": 27,
+        "hit@1": 0.8518518518518519,
+        "hit@3": 0.9259259259259259,
+        "hit@5": 0.9259259259259259,
+        "mrr": 0.8827160493827161
+      },
+      "by_group": {
+        "faq": {
+          "n": 22,
+          "hit@1": 0.8181818181818182,
+          "hit@3": 0.9090909090909091,
+          "hit@5": 0.9090909090909091,
+          "mrr": 0.8560606060606062
+        },
+        "needles": {
+          "n": 5,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "failures": [
+        {
+          "id": "faq-07",
+          "question": "Is a follow-up visit free?",
+          "evidence": "follow-up visit within 7 days of the first visit is free",
+          "rank": null,
+          "top_chunk": "made 11 hours before the slot are free of charge.\n\nThe Ophthalmology department in the Main Building is open Monday, Wednesday and Friday from 7:00 AM to 5:00 PM. A follow-up visit costs 1674 rupees a"
+        },
+        {
+          "id": "faq-11",
+          "question": "What is the charge if I cancel late?",
+          "evidence": "later cancellations are charged 100 rupees",
+          "rank": null,
+          "top_chunk": "made 11 hours before the slot are free of charge.\n\nThe ENT department in the Annexe is open alternate days from 10:00 AM to 3:00 PM. A X-ray costs 1442 rupees and the result is shared within 24 hours."
+        }
+      ]
+    }
+  },
+  "answers": null,
+  "ragas": null
+}
