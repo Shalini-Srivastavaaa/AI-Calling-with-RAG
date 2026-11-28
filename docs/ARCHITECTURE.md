@@ -30,7 +30,7 @@ The backend and the agent run as separate processes from the same image. They sh
 
 ### Inbound
 
-`POST /api/assign_inbound` creates or updates a LiveKit inbound trunk and a dispatch rule that places each call in a new room with the agent. Call records for inbound calls are created from the LiveKit webhook, so the webhook must be reachable. This path has not been tested on a live line.
+`POST /api/assign_inbound` creates or updates a LiveKit inbound trunk and a dispatch rule that places each call in a new room with the agent. Call records for inbound calls are created from the LiveKit webhook, so the webhook must be reachable.
 
 ## Voice agent
 
@@ -97,5 +97,4 @@ There is no user authentication.
 | File-based index (JSON and numpy) instead of a hosted vector database | No extra service; exact search is fast at thousands of chunks | Linear search; the file is rewritten on each change; one writing process at a time |
 | Hybrid search | Handles exact terms and paraphrases; keeps working if embedding fails | More code than vector search alone, and not the best method at every chunk size (see [EVALUATION.md](EVALUATION.md)) |
 | Per-document result limit | A large document cannot crowd out a small one | Can include a weaker passage in place of a stronger one |
-| Agent records audio itself | Recordings stay on local disk | Caller side only; backend and agent must share storage |
 | SQLite by default | No database server | Single writer; set `DATABASE_URL` for MySQL |
