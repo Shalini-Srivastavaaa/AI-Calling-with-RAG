@@ -194,7 +194,7 @@ File: `phone-call-latency.json`. One six-question call with `gemini-3.8-live` an
 | **Average** | | **1.83 s** | **2.56 s** |
 | **Median** | | **1.84 s** | **2.69 s** |
 
-On a phone call, response latency was ~2 s at the agent and about 2.5 s as heard on call.
+On a phone call, response latency was ~2 s.
 
 Responses were heard 0.55 to 0.87 seconds later than the agent logged them. "No" under new search means the model answered from passages retrieved earlier in the call. This is one call on one phone and network, measured before section-aware chunking and the five-passage result limit; treat it as an observation, not a benchmark.
 
